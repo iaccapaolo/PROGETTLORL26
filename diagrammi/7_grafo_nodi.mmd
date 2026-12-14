@@ -1,0 +1,51 @@
+---
+config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+---
+%% Grafo reale dei soli nodi, ricavato da 6_grafo_ros.mmd con ros2_graph/grafo_nodi.py. Freccia sottile: topic
+%% (da chi pubblica a chi legge, con i nomi dei topic); freccia spessa: action (dal client al server).
+flowchart TB
+  n_mission_coordinator["mission_coordinator"]:::main
+  n_wall_grasp_node["wall_grasp_node"]:::main
+  n_arm_control_node["arm_control_node"]:::main
+  n_laser_align_node["laser_align_node"]:::main
+  n_wall_detector_node["wall_detector_node"]:::main
+  n_magnet_gripper["magnet_gripper"]:::main
+  n_twist_mux["twist_mux"]:::main
+  n_ekf_node["ekf_node"]:::main
+  n_bt_navigator["bt_navigator"]:::node
+  n_behavior_server["behavior_server"]:::node
+  n_joint_state_broadcaster["joint_state_broadcaster"]:::node
+  n_arm_effort_controller["arm_effort_controller"]:::node
+  n_ros_gz_bridge["ros_gz_bridge"]:::node
+  n_platform_velocity_controller["platform_velocity_controller"]:::node
+  n_mission_coordinator == "arm/grasp_step" ==> n_wall_grasp_node
+  n_mission_coordinator == "arm/move_arm" ==> n_arm_control_node
+  n_wall_grasp_node == "arm/move_arm" ==> n_arm_control_node
+  n_mission_coordinator == "platform/align_base" ==> n_laser_align_node
+  n_mission_coordinator == "navigate_to_pose" ==> n_bt_navigator
+  n_mission_coordinator == "spin" ==> n_behavior_server
+  n_mission_coordinator -- "arm/gripper/detach" --> n_magnet_gripper
+  n_wall_grasp_node -- "arm/gripper/attach<br/>arm/gripper/detach" --> n_magnet_gripper
+  n_arm_control_node -- "arm_effort_controller/commands" --> n_arm_effort_controller
+  n_laser_align_node -- "platform/cmd_vel_align" --> n_twist_mux
+  n_laser_align_node -- "wall_segments" --> n_mission_coordinator
+  n_wall_detector_node -- "wall_detector/far" --> n_mission_coordinator
+  n_wall_detector_node -- "wall_detector/pose" --> n_wall_grasp_node
+  n_magnet_gripper -- "arm/gripper/state" --> n_mission_coordinator
+  n_magnet_gripper -- "arm/gripper/state" --> n_wall_grasp_node
+  n_magnet_gripper -- "arm/gripper/state" --> n_arm_control_node
+  n_magnet_gripper -- "arm/gripper/wall_1/attach<br/>arm/gripper/wall_1/detach" --> n_ros_gz_bridge
+  n_twist_mux -- "platform/cmd_vel_unstamped" --> n_platform_velocity_controller
+  n_ekf_node -- "platform/odom/filtered" --> n_bt_navigator
+  n_behavior_server -- "cmd_vel" --> n_twist_mux
+  n_joint_state_broadcaster -- "platform/joint_states" --> n_arm_control_node
+  n_ros_gz_bridge -- "platform/scan" --> n_laser_align_node
+  n_ros_gz_bridge -- "arm/camera/camera_info<br/>arm/camera/depth_image<br/>arm/camera/image" --> n_wall_detector_node
+  n_ros_gz_bridge -- "arm/gripper/wall_1/state<br/>model/wall_1/pose<br/>platform/ground_truth" --> n_magnet_gripper
+  n_ros_gz_bridge -- "platform/imu" --> n_ekf_node
+  n_platform_velocity_controller -- "platform/odom" --> n_ekf_node
+  classDef main fill:#dbeafe,stroke:#1d4ed8,stroke-width:2px,color:#0f172a
+  classDef node fill:#dcfce7,stroke:#15803d,stroke-width:1px,color:#0f172a

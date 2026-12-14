@@ -1,0 +1,24 @@
+%% Ciclo della missione (run() in mission_coordinator.py). La rimozione del muro è in 3_rimozione.mmd.
+%% Gli esiti finali sono ripetuti accanto a ogni punto da cui si arriva, così le frecce non si incrociano.
+flowchart TB
+  START(["Avvio"]) --> PREP["Preparazione<br/>braccio in trasporto,<br/>giro iniziale (solo SLAM)"]
+  PREP --> NAV["Navigazione verso il goal<br/>Nav2, fino a 3 tentativi<br/>navigate_to()"]
+  NAV -- "arrivato" --> DONE1(["Missione completata"])
+  NAV -- "fallita" --> FAIL1(["Missione fallita"])
+  NAV -- "passaggio bloccato" --> FIND{"C'è un muro nuovo<br/>da togliere?<br/>check_obstacle()"}
+  FIND -- "sì" --> REM["Rimozione del muro<br/>clear_passage()<br/>(diagramma 3)"]
+  REM -- "muro posato,<br/>costmap ripulite" --> NAV
+  REM -- "errore" --> FAIL2(["Missione fallita"])
+  FIND -- "no" --> AFTER{"Ha già tolto<br/>almeno un muro?"}
+  AFTER -- "no" --> FAIL3(["Missione fallita"])
+  AFTER -- "sì" --> RETRY["Riprova il goal,<br/>recuperi lasciati a Nav2<br/>go_to(goal)"]
+  RETRY -- "arrivato" --> DONE2(["Missione completata"])
+  RETRY -- "fallito" --> FAIL4(["Missione fallita"])
+
+
+  classDef fine fill:#dcfce7,stroke:#15803d,color:#0f172a
+  classDef errore fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef evidenza fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  class DONE1,DONE2 fine
+  class FAIL1,FAIL2,FAIL3,FAIL4 errore
+  class REM evidenza

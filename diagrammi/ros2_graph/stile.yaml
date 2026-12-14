@@ -1,0 +1,54 @@
+# Filtro e stile per ros2_graph (pip install ros2-graph), usato da genera_grafo.sh.
+# I nodi si escludono per nome esatto; topic e action con espressioni regolari.
+display_keys: false
+group_namespaces: false
+ignore:
+  nodes:
+    - /Graph_generator
+    - /controller_server
+    - /planner_server
+    - /smoother_server
+    - /velocity_smoother
+    - /waypoint_follower
+    - /lifecycle_manager_navigation
+    - /global_costmap/global_costmap
+    - /local_costmap/local_costmap
+    - /bt_navigator_navigate_through_poses_rclcpp_node
+    - /bt_navigator_navigate_to_pose_rclcpp_node
+    - /robot_state_publisher
+    - /slam
+    - /controller_manager
+    - /gz_ros2_control
+  topics:
+    - /tf_static
+    - /clock
+    - /robot_description
+    - /diagnostics
+    - /bond
+    - .*costmap.*
+    - /plan.*
+    - /local_plan
+    - /received_global_plan
+    - /transformed_global_plan
+    - /cost_cloud
+    - /goal_pose
+    - /initialpose
+    - /speed_limit
+    - /evaluation
+    - /marker
+    - /behavior_tree_log
+    - /lookahead_.*
+    - /aruco_single/(debug|result|marker|pixel|position)
+    - /wall_detector/top
+    - /amcl_pose
+    - /set_pose
+    - /aruco_single/transform
+  actions:
+    - /assisted_teleop
+    - /backup
+    - /compute_path.*
+    - /drive_on_heading
+    - /follow_.*
+    - /navigate_through_poses
+    - /smooth_path
+    - /wait

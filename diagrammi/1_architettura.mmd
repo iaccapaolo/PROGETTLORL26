@@ -1,0 +1,50 @@
+%% Architettura: i due robot (base mobile e braccio) come gruppi di nodi, il coordinatore sopra. Gazebo compare due
+%% volte, come sorgente dei dati dei sensori (in alto) e come destinazione dei comandi (in basso).
+flowchart TB
+  SENS["Gazebo: sensori<br/>lidar, telecamera"]
+  VIS["Visione<br/>aruco_single o<br/>wall_detector_node"]
+  COORD["Coordinatore della missione<br/>mission_coordinator.py"]
+
+  subgraph BASE["Base mobile (Husky)"]
+    NAV["Navigazione<br/>Nav2 + EKF + AMCL o SLAM"]
+    ALIGN["Allineamento<br/>laser_align_node"]
+    MUX["twist_mux<br/>(anche la tastiera)"]
+  end
+
+  subgraph ARM["Braccio (UR5e)"]
+    GRASP["Presa<br/>wall_grasp_node"]
+    ARMC["Controllo del braccio<br/>arm_control_node"]
+    GRIP["Pinza magnetica<br/>magnet_gripper.py"]
+  end
+
+  ACT["Gazebo: attuatori<br/>ruote, giunti del braccio, giunti dei muri"]
+
+  SENS -- "immagini" --> VIS
+  SENS -- "lidar" --> BASE
+  VIS -. "muri rossi da lontano" .-> COORD
+  VIS -- "posa del muro" --> GRASP
+
+  COORD == "NavigateToPose,<br/>Spin" ==> NAV
+  COORD == "AlignBase" ==> ALIGN
+  ALIGN -. "segmenti del lidar" .-> COORD
+  COORD == "GraspStep" ==> GRASP
+  COORD == "MoveArm<br/>(pose con nome)" ==> ARMC
+
+  NAV -- "cmd_vel" --> MUX
+  ALIGN -- "cmd_vel" --> MUX
+  GRASP == "MoveArm" ==> ARMC
+  GRASP -- "attach / detach" --> GRIP
+
+  MUX -- "velocità" --> ACT
+  ARMC <-- "coppie / stato<br/>dei giunti" --> ACT
+  GRIP -- "aggancio" --> ACT
+
+
+  classDef nostro fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef esterno fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  classDef sim fill:#fef3c7,stroke:#b45309,color:#0f172a
+  class COORD,ALIGN,GRASP,VIS,ARMC,GRIP nostro
+  class NAV,MUX esterno
+  class SENS,ACT sim
+  style BASE fill:#fafafa,stroke:#94a3b8,stroke-dasharray:4
+  style ARM fill:#fafafa,stroke:#94a3b8,stroke-dasharray:4

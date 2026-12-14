@@ -1,0 +1,31 @@
+%% Rimozione di un muro: clear_passage(), remove_wall() e pick_up() in mission_coordinator.py.
+%% Due colonne (preparazione, presa e deposito) per stare in una slide 4:3. "Missione fallita" è ripetuto accanto a
+%% ogni punto da cui si arriva, così le frecce non si incrociano.
+flowchart LR
+  subgraph PREP["1. Preparazione"]
+    direction TB
+    APPROACH["Avvicinamento (solo SLAM)<br/>oltre 2 m: rotazione verso<br/>il muro, normale dal lidar,<br/>waypoint di Nav2; poi<br/>rotazione verso il muro"]
+    APPROACH --> ALIGN["Allineamento col lidar<br/>AlignBase: faccia a 0,75 m"]
+    ALIGN -- "fallito" --> FAIL1(["Missione fallita"])
+    ALIGN -- "riuscito" --> READY{"Lato del deposito<br/>libero nella mappa?"}
+    READY -- "nessuno" --> FAIL2(["Missione fallita"])
+    READY -- "sinistra o destra" --> OBS["Braccio in osservazione"]
+  end
+  subgraph WORK["2. Presa e deposito"]
+    direction TB
+    PICK["Presa: approach, grasp<br/>(3 tentativi ciascuno),<br/>attach, lift"]
+    PICK --> LIFTED{"Presa riuscita e<br/>muro sparito<br/>dal lidar?"}
+    LIFTED -- "no: rilascia,<br/>osservazione, riprova<br/>(fino a 3 volte)" --> PICK
+    LIFTED -- "no, dopo 3 volte" --> FAIL3(["Missione fallita"])
+    LIFTED -- "sì" --> PLACE["Deposito sul lato scelto<br/>place, lower, release"]
+    PLACE --> BACK["Braccio in osservazione,<br/>poi in trasporto;<br/>posizione del muro ricordata"]
+    BACK --> DONE(["Muro rimosso"])
+  end
+  PREP == "lato scelto" ==> WORK
+
+  classDef fine fill:#dcfce7,stroke:#15803d,color:#0f172a
+  classDef errore fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  class DONE fine
+  class FAIL1,FAIL2,FAIL3 errore
+  style PREP fill:#fafafa,stroke:#94a3b8,stroke-dasharray:4
+  style WORK fill:#fafafa,stroke:#94a3b8,stroke-dasharray:4

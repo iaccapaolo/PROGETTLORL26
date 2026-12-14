@@ -1,0 +1,35 @@
+%% Allineamento e presa di un muro: messaggi tra i nodi, nell'ordine in cui avvengono.
+sequenceDiagram
+  participant C as Coordinatore
+  participant L as laser_align_node
+  participant G as wall_grasp_node
+  participant K as arm_control_node
+  participant M as Pinza (magnet_gripper + Gazebo)
+
+  C->>L: AlignBase (faccia a 0,75 m, posizione del muro)
+  L-->>C: base allineata
+  Note over C: lato del deposito dalla mappa
+  C->>K: MoveArm: posa di osservazione
+
+  C->>G: GraspStep approach, grasp
+  Note over G: posa del muro da ArUco o profondità,<br/>nuovo approach se si è spostato
+  G->>K: MoveArm: sopra la piastra, poi dentro
+
+  C->>G: GraspStep attach
+  Note over G: controllo TF: pinza sulla piastra
+  G->>M: attach
+  M-->>G: attached
+  M-->>K: attached: carico nel modello dinamico
+
+  C->>G: GraspStep lift
+  G->>K: MoveArm: 35 cm più in alto
+  Note over C: controllo: muro sparito dal lidar
+
+  C->>G: GraspStep place (lato), lower, release
+  G->>K: MoveArm: sopra il deposito, poi giù
+  G->>M: detach
+  M-->>G: detached
+  G->>K: MoveArm: si allontana dal muro
+
+  C->>K: MoveArm: osservazione, poi trasporto
+

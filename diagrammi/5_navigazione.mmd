@@ -1,0 +1,29 @@
+%% Le due modalità di navigazione (argomento use_slam di mission.launch.py).
+flowchart TB
+  COMMON["In comune<br/>EKF (ruote + giroscopio),<br/>Nav2, allineamento col lidar,<br/>presa con ArUco o profondità<br/>(argomento wall_detection)"]
+
+  subgraph AMCLMODE["Con mappa salvata · use_slam:=false"]
+    direction TB
+    A1["Localizzazione<br/>AMCL sulla mappa salvata"]
+    A2["Blocco riconosciuto quando<br/>Nav2 avvia un recupero:<br/>celle occupate che nella<br/>mappa sono libere"]
+    A3["Allineamento dal punto<br/>dove la base si è fermata,<br/>muro cercato davanti<br/>alla base"]
+    A1 --> A2 --> A3
+  end
+
+  subgraph SLAMMODE["Senza mappa · use_slam:=true"]
+    direction TB
+    S1["Localizzazione<br/>slam_toolbox,<br/>giro iniziale sul posto"]
+    S2["Blocco riconosciuto<br/>in continuo: segmento<br/>del lidar lungo 0,40 m<br/>e muro rosso visto<br/>dalla telecamera"]
+    S3["Oltre 2 m: normale dal lidar<br/>e waypoint davanti al muro;<br/>allineamento con la<br/>posizione del muro"]
+    S1 --> S2 --> S3
+  end
+
+  COMMON --> AMCLMODE
+  COMMON --> SLAMMODE
+
+  classDef amcl fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef slam fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef comune fill:#ede9fe,stroke:#7c3aed,color:#0f172a
+  class COMMON comune
+  class A1,A2,A3 amcl
+  class S1,S2,S3 slam
