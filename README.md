@@ -28,8 +28,8 @@ Il container (immagine `rl_project_img`, container `rl_project_cont`) fornisce U
 
 ```bash
 cd ~
-git clone https://github.com/iaccapaolo/Progetto-ROBOTICS-LAB.git
-cd Progetto-ROBOTICS-LAB
+git clone https://github.com/iaccapaolo/PROGETTLORL26.git
+cd PROGETTLORL26
 chmod +x start.sh connect.sh docker_scripts/*.sh
 ./start.sh
 ```
@@ -50,7 +50,7 @@ cd ~/ros2_ws && colcon build --symlink-install && source install/setup.bash
 
 ## Uso
 
-Questi sono i comandi più usati, da lanciare nel terminale del container. L'elenco completo di comandi e argomenti dei launch è nell'appendice A della relazione ([`DOC/main.pdf`](DOC/main.pdf)).
+Questi sono i comandi più usati, da lanciare nel terminale del container.
 
 | Mondo | Contenuto |
 | --- | --- |
@@ -87,6 +87,7 @@ Argomenti di `mission.launch.py`:
   - `office`
   - `office_test`
   - `warehouse`
+  - `wall`, `wall_plain` (per le prove del solo braccio)
 - `use_slam`, come il robot si localizza:
   - `true` (default): SLAM, senza mappa. Il passaggio bloccato si riconosce da lidar e telecamera insieme.
   - `false`: mappa salvata e AMCL. La mappa salvata esiste solo per `arena`.
@@ -143,15 +144,14 @@ Base e braccio sono due sottosistemi con topic separati (`/platform/...`, `/arm/
 | `/wall_detector/far`, `/wall_segments` | `geometry_msgs/PoseArray` | `wall_detector_node`, `laser_align_node` | coordinatore |
 | `/platform/cmd_vel_unstamped` | `geometry_msgs/Twist` | `twist_mux` | controller delle ruote |
 
-L'elenco completo dei topic è nell'appendice A della relazione. Le action sono definite in `interfaces/action/`.
+Le action sono definite in `interfaces/action/`.
 
 ## Struttura del repository
 
 ```text
-Progetto-ROBOTICS-LAB/
+PROGETTLORL26/
 ├── start.sh, connect.sh      # avvio del container e terminali aggiuntivi
 ├── docker_scripts/           # Dockerfile e script del corso
-├── DOC/                      # relazione, guida al codice (workflow/), architettura (architettura/)
 └── src/
     ├── description/          # pacchetto husky_ur_description: modello del robot, controller, mondi, avvio di Gazebo
     │   ├── urdf/             # robot completo, ros2_control del braccio, sensori, pinza
@@ -197,7 +197,6 @@ Valori misurati in simulazione.
 - Ogni muro isolato rosso della forma giusta viene trattato come un blocco, anche se non chiude un passaggio.
 - L'ingombro di Nav2 è 2D: il braccio nella posa di trasporto sporge di 15 cm, a più di 0,7 m da terra, e non è protetto dalle costmap.
 - La pinza non ha un sensore di contatto: l'aggancio è un giunto di Gazebo, abilitato dai controlli TF.
-- 
 
 ## Crediti
 
