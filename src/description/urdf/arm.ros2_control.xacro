@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <!-- un giunto del braccio: interfaccia di comando in coppia -->
+  <xacro:macro name="arm_joint" params="name initial">
+    <joint name="${name}">
+      <command_interface name="effort"/>
+      <state_interface name="position">
+        <param name="initial_value">${initial}</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+  </xacro:macro>
+
+  <xacro:macro name="arm_ros2_control" params="prefix">
+    <ros2_control name="arm_hardware" type="system">
+      <hardware>
+        <plugin>ign_ros2_control/IgnitionSystem</plugin>
+      </hardware>
+      <!-- posa iniziale (gomito piegato, pinza e telecamera rivolte in basso, lontano dalle singolarità) -->
+      <xacro:arm_joint name="${prefix}shoulder_pan_joint"  initial="0.0"/>
+      <xacro:arm_joint name="${prefix}shoulder_lift_joint" initial="-1.57"/>
+      <xacro:arm_joint name="${prefix}elbow_joint"         initial="1.57"/>
+      <xacro:arm_joint name="${prefix}wrist_1_joint"       initial="-1.57"/>
+      <xacro:arm_joint name="${prefix}wrist_2_joint"       initial="-1.57"/>
+      <xacro:arm_joint name="${prefix}wrist_3_joint"       initial="1.57"/>
+    </ros2_control>
+  </xacro:macro>
+
+</robot>

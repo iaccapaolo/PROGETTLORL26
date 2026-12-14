@@ -1,0 +1,11 @@
+# goal: posa del grasp point in arm_base_link, raggiunta lungo un segmento cartesiano
+geometry_msgs/Pose pose
+---
+# risultato
+bool success
+string message           # perché il goal è stato rifiutato o è fallito
+float64 final_error      # m, errore di posizione del grasp point alla fine del moto
+---
+# feedback
+float64 elapsed          # s, tempo dall'inizio del moto
+float64 position_error   # m, errore di posizione attuale del grasp point

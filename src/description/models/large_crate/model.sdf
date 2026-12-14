@@ -1,0 +1,43 @@
+<?xml version='1.0' ?>
+<sdf version="1.6">
+  <model name="large_crate">
+    <static>true</static>
+    <link name="link">
+      <inertial>
+        <pose>0 0 0.25 0 0 0</pose>
+        <mass>8</mass>
+        <inertia>
+          <ixx>0.36485966</ixx>
+          <ixy>0.0</ixy>
+          <ixz>0.0</ixz>
+          <iyy>0.93845015</iyy>
+          <iyz>0.0</iyz>
+          <izz>0.98351090</izz>
+        </inertia>
+      </inertial>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://large_crate/meshes/LargeCrate.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1.0 1.0 1.0</diffuse>
+          <specular>1.0 1.0 1.0</specular>
+          <pbr>
+            <metal>
+              <albedo_map>materials/textures/Crate_Albedo.jpg</albedo_map>
+              <normal_map>materials/textures/Crate_Normal.jpg</normal_map>
+              <roughness_map>materials/textures/Crate_Roughness.jpg</roughness_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+
+      <collision name="body">
+        <pose>0.000 -0.007 0.245 0 0 0</pose>
+        <geometry><box><size>1.085 0.556 0.490</size></box></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

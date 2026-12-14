@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- modello Fuel OpenRobotics/Pallet_Standard; modifiche per questo progetto: collisioni a scatola, statico, texture ridotte a 1024 px. Statico, con poche scatole di collisione: le forme di collisione costano alla fisica a ogni passo anche in un modello statico (con 349 forme nel magazzino la simulazione andava a meno di metà del tempo reale) -->
+<sdf version="1.9">
+  <model name="pallet">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry><mesh><uri>model://pallet/base_visual.glb</uri></mesh></geometry>
+      </visual>
+      <collision name="body">
+        <pose>0 0 0.0725 0 0 0</pose>
+        <geometry><box><size>1.2 1.0 0.145</size></box></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

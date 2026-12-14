@@ -1,0 +1,151 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <!-- system di Gazebo che fanno funzionare i sensori: sensori di rendering (lidar, telecamere) e IMU.
+       Il mondo vuoto non li carica, quindi arrivano con il robot,
+       come nell'esempio iiwa del corso. -->
+  <gazebo>
+    <plugin filename="ignition-gazebo-sensors-system" name="ignition::gazebo::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <!-- le IMU le calcola un system a parte, non quello di rendering -->
+    <plugin filename="ignition-gazebo-imu-system" name="ignition::gazebo::systems::Imu"/>
+    <!-- ground truth: la posa vera del robot dalla simulazione, solo per misurare gli errori di stima -->
+    <plugin filename="ignition-gazebo-odometry-publisher-system"
+            name="ignition::gazebo::systems::OdometryPublisher">
+      <odom_frame>world</odom_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+      <odom_topic>platform/ground_truth</odom_topic>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <dimensions>2</dimensions>
+    </plugin>
+  </gazebo>
+
+  <!-- lidar 2D anteriore della base, montato in basso per vedere i muri -->
+  <xacro:macro name="front_lidar" params="parent">
+    <link name="lidar_link">
+      <visual>
+        <geometry><cylinder radius="0.03" length="0.05"/></geometry>
+        <material name="lidar_black"><color rgba="0.1 0.1 0.1 1"/></material>
+      </visual>
+    </link>
+    <joint name="lidar_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="lidar_link"/>
+      <!-- 12 cm davanti all'attacco del paraurti: davanti al telaio e alle ruote anteriori -->
+      <origin xyz="0.12 0 0" rpy="0 0 0"/>
+    </joint>
+
+    <gazebo reference="lidar_link">
+      <sensor name="front_lidar" type="gpu_lidar">
+        <topic>platform/scan</topic>
+        <ignition_frame_id>lidar_link</ignition_frame_id>
+        <update_rate>10</update_rate>
+        <always_on>true</always_on>
+        <visualize>true</visualize>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>360</samples>
+              <resolution>1</resolution>
+              <min_angle>-1.5708</min_angle>
+              <max_angle>1.5708</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.10</min>
+            <max>10.0</max>
+            <resolution>0.01</resolution>
+          </range>
+        </lidar>
+      </sensor>
+    </gazebo>
+  </xacro:macro>
+
+  <!-- IMU della base (struttura della macro microstrain_imu di clearpath_sensors_description).
+       Il suo giroscopio dà la velocità di yaw all'EKF di robot_localization; il rumore è quello dell'esempio IMU di Gazebo -->
+  <xacro:macro name="base_imu" params="parent">
+    <link name="imu_link">
+      <visual>
+        <geometry><box size="0.02 0.02 0.005"/></geometry>
+        <material name="imu_grey"><color rgba="0.3 0.3 0.3 1"/></material>
+      </visual>
+    </link>
+    <joint name="imu_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="imu_link"/>
+      <!-- sulla verticale per il centro della base, l'asse delle rotazioni sul posto -->
+      <origin xyz="0 0 0.1" rpy="0 0 0"/>
+    </joint>
+
+    <gazebo reference="imu_link">
+      <sensor name="base_imu" type="imu">
+        <topic>platform/imu</topic>
+        <ignition_frame_id>imu_link</ignition_frame_id>
+        <update_rate>100</update_rate>
+        <always_on>true</always_on>
+        <imu>
+          <angular_velocity>
+            <x><noise type="gaussian"><mean>0.0</mean><stddev>2e-4</stddev></noise></x>
+            <y><noise type="gaussian"><mean>0.0</mean><stddev>2e-4</stddev></noise></y>
+            <z><noise type="gaussian"><mean>0.0</mean><stddev>2e-4</stddev></noise></z>
+          </angular_velocity>
+          <linear_acceleration>
+            <x><noise type="gaussian"><mean>0.0</mean><stddev>1.7e-2</stddev></noise></x>
+            <y><noise type="gaussian"><mean>0.0</mean><stddev>1.7e-2</stddev></noise></y>
+            <z><noise type="gaussian"><mean>0.0</mean><stddev>1.7e-2</stddev></noise></z>
+          </linear_acceleration>
+        </imu>
+      </sensor>
+    </gazebo>
+  </xacro:macro>
+
+
+
+  <!-- telecamera RGB-D sul polso del braccio, rivolta lungo la direzione di avvicinamento -->
+  <xacro:macro name="wrist_camera" params="parent prefix">
+    <link name="${prefix}camera_link">
+      <visual>
+        <geometry><box size="0.025 0.09 0.025"/></geometry>
+        <material name="camera_grey"><color rgba="0.3 0.3 0.3 1"/></material>
+      </visual>
+    </link>
+    <joint name="${prefix}camera_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}camera_link"/>
+      <!-- accanto alla flangia; la rotazione di -90 gradi attorno a y fa coincidere l'asse x della telecamera
+           (direzione di vista in Gazebo) con l'asse z di tool0 (direzione di avvicinamento) -->
+      <origin xyz="0.07 0 0" rpy="0 -1.5708 0"/>
+    </joint>
+
+    <!-- frame ottico, convenzione ROS: z in avanti, x a destra, y in basso -->
+    <link name="${prefix}camera_optical_frame"/>
+    <joint name="${prefix}camera_optical_joint" type="fixed">
+      <parent link="${prefix}camera_link"/>
+      <child link="${prefix}camera_optical_frame"/>
+      <origin xyz="0 0 0" rpy="-1.5708 0 -1.5708"/>
+    </joint>
+
+    <gazebo reference="${prefix}camera_link">
+      <sensor name="wrist_camera" type="rgbd_camera">
+        <topic>arm/camera</topic>
+        <ignition_frame_id>${prefix}camera_optical_frame</ignition_frame_id>
+        <update_rate>10</update_rate>      <!-- simulazione più leggera: prima 15 Hz, 640 x 480 -->
+        <always_on>true</always_on>
+        <camera>
+          <horizontal_fov>1.204</horizontal_fov>
+          <image>
+            <width>320</width>
+            <height>240</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.1</near>
+            <far>10.0</far>
+          </clip>
+        </camera>
+      </sensor>
+    </gazebo>
+  </xacro:macro>
+
+</robot>

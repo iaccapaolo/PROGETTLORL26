@@ -1,0 +1,10 @@
+# goal: un passo della sequenza di presa
+string command           # approach, grasp, attach, lift, place, lower, release
+string side              # solo place: a sinistra o a destra della base (vuoto: sinistra)
+---
+# risultato
+bool success
+string message           # per esempio muro non visibile, pinza fuori dalla piastra
+---
+# feedback
+float64 position_error   # m, errore di posizione del moto del braccio del passo

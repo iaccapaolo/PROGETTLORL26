@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- modello Fuel OpenRobotics/OfficeChairGrey; modifiche per questo progetto: collisioni a scatola, statico. Statico, con poche scatole di collisione: le forme di collisione costano alla fisica a ogni passo anche in un modello statico (con 349 forme nel magazzino la simulazione andava a meno di metà del tempo reale) -->
+<sdf version="1.9">
+  <model name="office_chair">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry><mesh><uri>model://office_chair/meshes/OfficeChairGrey.obj</uri></mesh></geometry>
+      </visual>
+      <collision name="body">
+        <pose>0.002 0.102 0.572 0 0 0</pose>
+        <geometry><box><size>0.708 0.698 1.141</size></box></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

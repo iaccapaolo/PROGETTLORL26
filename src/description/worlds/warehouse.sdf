@@ -1,0 +1,152 @@
+<?xml version="1.0" ?>
+<!-- magazzino mai mappato (fase 6.4): tre stanze che comunicano solo attraverso passaggi chiusi da muri
+     rimovibili. Pareti dell'edificio alte 2,5 m, arredi da Gazebo Fuel (models/, OpenRobotics, vedi README).
+     Stanza 1, ricevimento merci: x da -1 a 6, y da -2 a 3, robot nell'origine.
+     Stanza 2, deposito: x da -1 a 13, y da 3 a 9.8, divisa da una fila di scaffali per pallet in x = 6.
+     Stanza 3, ufficio: x da 6 a 13, y da -2 a 3, goal in (10.3, 0).
+     Percorso: stanza 1 -> wall_1 -> deposito, parte ovest -> wall_2 -> deposito, parte est -> wall_3 -> ufficio. -->
+<sdf version="1.6">
+  <world name="warehouse">
+    <physics name="3ms" type="ignored">
+      <max_step_size>0.003</max_step_size>  <!-- simulazione più leggera: un passo di controllo del braccio per passo di fisica (333 Hz) -->
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="ignition-gazebo-physics-system" name="gz::sim::systems::Physics"></plugin>
+    <plugin filename="ignition-gazebo-user-commands-system" name="gz::sim::systems::UserCommands"></plugin>
+    <plugin filename="ignition-gazebo-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"></plugin>
+    <plugin filename="ignition-gazebo-contact-system" name="gz::sim::systems::Contact"></plugin>
+
+    <scene>
+      <ambient>0.5 0.5 0.5 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+    </scene>
+    <!-- niente ombre: con pareti alte 2,5 m scurirebbero stanze intere, e costano tempo di rendering al lidar
+         e alla telecamera -->
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry></collision>
+        <visual name="visual"><geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <material><ambient>0.6 0.6 0.58 1</ambient><diffuse>0.6 0.6 0.58 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <!-- pareti dell'edificio, alte 2,5 m, spesse 0,1 m. Porte larghe 1,4 m su y = 3 -->
+    <model name="warehouse">
+      <static>true</static>
+      <link name="link">
+        <collision name="south"><pose>6 -2 1.25 0 0 0</pose><geometry><box><size>14.1 0.1 2.5</size></box></geometry></collision>
+        <visual name="south"><pose>6 -2 1.25 0 0 0</pose><geometry><box><size>14.1 0.1 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="north"><pose>6 9.8 1.25 0 0 0</pose><geometry><box><size>14.1 0.1 2.5</size></box></geometry></collision>
+        <visual name="north"><pose>6 9.8 1.25 0 0 0</pose><geometry><box><size>14.1 0.1 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="west"><pose>-1 3.9 1.25 0 0 0</pose><geometry><box><size>0.1 11.9 2.5</size></box></geometry></collision>
+        <visual name="west"><pose>-1 3.9 1.25 0 0 0</pose><geometry><box><size>0.1 11.9 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="east"><pose>13 3.9 1.25 0 0 0</pose><geometry><box><size>0.1 11.9 2.5</size></box></geometry></collision>
+        <visual name="east"><pose>13 3.9 1.25 0 0 0</pose><geometry><box><size>0.1 11.9 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="middle_west"><pose>0.25 3 1.25 0 0 0</pose><geometry><box><size>2.6 0.1 2.5</size></box></geometry></collision>
+        <visual name="middle_west"><pose>0.25 3 1.25 0 0 0</pose><geometry><box><size>2.6 0.1 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="middle_centre"><pose>6.25 3 1.25 0 0 0</pose><geometry><box><size>6.8 0.1 2.5</size></box></geometry></collision>
+        <visual name="middle_centre"><pose>6.25 3 1.25 0 0 0</pose><geometry><box><size>6.8 0.1 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="middle_east"><pose>12 3 1.25 0 0 0</pose><geometry><box><size>2.1 0.1 2.5</size></box></geometry></collision>
+        <visual name="middle_east"><pose>12 3 1.25 0 0 0</pose><geometry><box><size>2.1 0.1 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+        <collision name="rooms"><pose>6 0.5 1.25 0 0 0</pose><geometry><box><size>0.1 5.1 2.5</size></box></geometry></collision>
+        <visual name="rooms"><pose>6 0.5 1.25 0 0 0</pose><geometry><box><size>0.1 5.1 2.5</size></box></geometry><material><ambient>0.85 0.84 0.8 1</ambient><diffuse>0.85 0.84 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <!-- ricevimento merci (stanza 1): muletto parcheggiato alla parete est, transpallet, pallet carichi alla parete sud -->
+    <include><uri>model://forklift</uri><name>forklift_1</name><pose>5.2 -1 0 0 0 0</pose></include>
+    <include><uri>model://pallet_jack</uri><name>pallet_jack_1</name><pose>3.6 -1.2 0 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_1</name><pose>0.4 -1.35 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_1</name><pose>0.15 -1.55 0.295 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_2</name><pose>0.65 -1.55 0.295 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_3</name><pose>0.15 -1.15 0.295 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_4</name><pose>0.65 -1.15 0.295 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_5</name><pose>0.15 -1.55 0.595 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_6</name><pose>0.65 -1.15 0.595 0 0 0.3</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_2</name><pose>1.9 -1.35 0 0 0 0</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_1</name><pose>1.9 -1.35 0.145 0 0 0</pose></include>
+    <include><uri>model://trash_bin</uri><name>trash_bin_1</name><pose>-0.7 2.6 0 0 0 0</pose></include>
+    <!-- deposito (stanza 2): lo divide una fila di scaffali per pallet, dalla parete sud alla parete nord, con un
+         varco largo 1,4 m (y da 5.70 a 7.10). Ripiano basso carico di pallet e casse: il lidar (0,22 m
+         dal pavimento) li vede, e la base non può passare sotto le travi -->
+    <include><uri>model://pallet_rack</uri><name>pallet_rack_1</name><pose>6 4.38 0 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_3</name><pose>6 3.76 0 0 0 1.571</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_2</name><pose>6 3.76 0.145 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_4</name><pose>6 5 0 0 0 1.571</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_3</name><pose>6 5 0.145 0 0 1.571</pose></include>
+    <include><uri>model://pallet_rack</uri><name>pallet_rack_2</name><pose>6 8.42 0 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_5</name><pose>6 7.8 0 0 0 1.571</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_4</name><pose>6 7.8 0.145 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_6</name><pose>6 9.04 0 0 0 1.571</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_5</name><pose>6 9.04 0.145 0 0 1.571</pose></include>
+    <!-- cassa davanti allo scaffale nord, accanto al varco: alla sinistra della base allineata davanti a wall_2
+         (ruotato di -15 gradi, così la base si gira verso la cassa), dove di default si poserebbe il muro:
+         va posato a destra -->
+    <include><uri>model://large_crate</uri><name>large_crate_6</name><pose>4.93 7.61 0 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_7</name><pose>4.93 7.45 0.64 0 0 1.571</pose></include>
+    <!-- parte ovest: scaffali alle pareti, una scatola su ogni ripiano basso (la vede il lidar) -->
+    <include><uri>model://storage_rack</uri><name>storage_rack_1</name><pose>-0.59 5 0 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_8</name><pose>-0.59 4.73 0.31 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_9</name><pose>-0.59 5.27 0.31 0 0 1.571</pose></include>
+    <include><uri>model://storage_rack</uri><name>storage_rack_2</name><pose>-0.59 6.35 0 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_10</name><pose>-0.59 6.08 0.31 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_11</name><pose>-0.59 6.62 0.31 0 0 1.571</pose></include>
+    <include><uri>model://storage_rack</uri><name>storage_rack_3</name><pose>-0.59 7.7 0 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_12</name><pose>-0.59 7.43 0.31 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_13</name><pose>-0.59 7.97 0.31 0 0 1.571</pose></include>
+    <include><uri>model://picking_shelves</uri><name>picking_shelves_1</name><pose>0.5 9.52 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_14</name><pose>0.5 9.52 0.226 0 0 0</pose></include>
+    <include><uri>model://picking_shelves</uri><name>picking_shelves_2</name><pose>1.5 9.52 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_15</name><pose>1.5 9.52 0.226 0 0 0</pose></include>
+    <include><uri>model://picking_shelves</uri><name>picking_shelves_3</name><pose>2.5 9.52 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_16</name><pose>2.5 9.52 0.226 0 0 0</pose></include>
+    <include><uri>model://picking_shelves</uri><name>picking_shelves_4</name><pose>3.5 9.52 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_17</name><pose>3.5 9.52 0.226 0 0 0</pose></include>
+    <!-- parte est: scaffali alla parete nord, pallet alla parete est -->
+    <include><uri>model://storage_rack</uri><name>storage_rack_4</name><pose>7.6 9.39 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_18</name><pose>7.3 9.39 0.31 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_19</name><pose>7.9 9.39 0.31 0 0 0</pose></include>
+    <include><uri>model://storage_rack</uri><name>storage_rack_5</name><pose>8.95 9.39 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_20</name><pose>8.65 9.39 0.31 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_21</name><pose>9.25 9.39 0.31 0 0 0</pose></include>
+    <include><uri>model://storage_rack</uri><name>storage_rack_6</name><pose>10.3 9.39 0 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_22</name><pose>10 9.39 0.31 0 0 0</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_23</name><pose>10.6 9.39 0.31 0 0 0</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_7</name><pose>12.3 6.2 0 0 0 1.571</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_7</name><pose>12.3 6.2 0.145 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_8</name><pose>12.3 7.6 0 0 0 1.571</pose></include>
+    <include><uri>model://large_crate</uri><name>large_crate_8</name><pose>12.3 7.6 0.145 0 0 1.571</pose></include>
+    <include><uri>model://pallet</uri><name>pallet_9</name><pose>12.3 8.95 0 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_24</name><pose>12.3 8.7 0.295 0 0 1.571</pose></include>
+    <include><uri>model://cardboard_box</uri><name>cardboard_box_25</name><pose>12.3 9.2 0.295 0 0 1.571</pose></include>
+    <include><uri>model://pallet_jack</uri><name>pallet_jack_2</name><pose>12.2 4.4 0 0 0 0</pose></include>
+    <!-- ufficio (stanza 3): scrivanie e sedie alla parete sud, armadi alle pareti -->
+    <include><uri>model://desk</uri><name>desk_1</name><pose>8.2 -1.7 0 0 0 1.571</pose></include>
+    <include><uri>model://office_chair</uri><name>office_chair_1</name><pose>8.2 -1.05 0 0 0 3.142</pose></include>
+    <include><uri>model://desk</uri><name>desk_2</name><pose>9.4 -1.7 0 0 0 1.571</pose></include>
+    <include><uri>model://office_chair</uri><name>office_chair_2</name><pose>9.4 -1.05 0 0 0 3.142</pose></include>
+    <include><uri>model://trash_bin</uri><name>trash_bin_2</name><pose>10.3 -1.75 0 0 0 0</pose></include>
+    <include><uri>model://metal_cabinet</uri><name>metal_cabinet_1</name><pose>12.72 1 0 0 0 -1.571</pose></include>
+    <include><uri>model://metal_cabinet</uri><name>metal_cabinet_2</name><pose>12.72 0 0 0 0 -1.571</pose></include>
+    <include><uri>model://white_cabinet</uri><name>white_cabinet_1</name><pose>6.28 1.6 0 0 0 1.571</pose></include>
+
+    <!-- muri da togliere (rossi, senza marker), ruotati di 15-20 gradi rispetto al passaggio: i varchi ai loro
+         lati sono troppo stretti per la base.
+         wall_1: porta tra ricevimento merci e deposito (x da 1.5 a 2.9 su y = 3);
+         wall_2: varco della fila di scaffali (ingresso ovest, x = 5.1); una cassa alla sua sinistra (vedi sopra);
+         wall_3: porta tra deposito e ufficio (x da 9.6 a 11.0 su y = 3) -->
+    <include><uri>model://wall_plain</uri><name>wall_1</name><pose>2.2 3.0 0.175 0 0 1.31</pose></include>
+    <include><uri>model://wall_plain</uri><name>wall_2</name><pose>5.1 6.4 0.175 0 0 -0.26</pose></include>
+    <include><uri>model://wall_plain</uri><name>wall_3</name><pose>10.3 3.0 0.175 0 0 1.92</pose></include>
+
+  </world>
+</sdf>

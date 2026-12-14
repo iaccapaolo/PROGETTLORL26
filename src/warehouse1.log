@@ -1,0 +1,1134 @@
+[INFO] [launch]: All log files can be found below /home/user/.ros/log/2026-12-10-11-55-12-670204-paolo-XPS-15-7590-10625
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [10628]
+[INFO] [ign gazebo-2]: process started with pid [10630]
+[INFO] [create-3]: process started with pid [10632]
+[INFO] [parameter_bridge-4]: process started with pid [10635]
+[INFO] [parameter_bridge-5]: process started with pid [10637]
+[INFO] [parameter_bridge-6]: process started with pid [10639]
+[INFO] [magnet_gripper.py-7]: process started with pid [10641]
+[INFO] [ekf_node-8]: process started with pid [10643]
+[INFO] [ros2_kdl_node-9]: process started with pid [10645]
+[INFO] [single-10]: process started with pid [10647]
+[INFO] [wall_detector_node-11]: process started with pid [10649]
+[INFO] [aruco_grasp_node-12]: process started with pid [10651]
+[ros2_kdl_node-9] [INFO] [1796903713.351377768] [ros2_kdl_node]: Current cmd interface is: 'effort'
+[ros2_kdl_node-9] [INFO] [1796903713.351773447] [ros2_kdl_node]: Current trajectory type is: 'linear'
+[ros2_kdl_node-9] [INFO] [1796903713.351853637] [ros2_kdl_node]: Current s type is: 'trapezoidal'
+[parameter_bridge-4] [INFO] [1796903713.376380273] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (ignition.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[robot_state_publisher-1] [INFO] [1796903713.393471452] [robot_state_publisher]: got segment arm_base
+[robot_state_publisher-1] [INFO] [1796903713.393647479] [robot_state_publisher]: got segment arm_base_link
+[robot_state_publisher-1] [INFO] [1796903713.393676389] [robot_state_publisher]: got segment arm_base_link_inertia
+[robot_state_publisher-1] [INFO] [1796903713.393691234] [robot_state_publisher]: got segment arm_camera_link
+[robot_state_publisher-1] [INFO] [1796903713.393704366] [robot_state_publisher]: got segment arm_camera_optical_frame
+[robot_state_publisher-1] [INFO] [1796903713.393717621] [robot_state_publisher]: got segment arm_flange
+[robot_state_publisher-1] [INFO] [1796903713.393726964] [robot_state_publisher]: got segment arm_forearm_link
+[robot_state_publisher-1] [INFO] [1796903713.393733989] [robot_state_publisher]: got segment arm_ft_frame
+[robot_state_publisher-1] [INFO] [1796903713.393741098] [robot_state_publisher]: got segment arm_grasp_point
+[robot_state_publisher-1] [INFO] [1796903713.393747791] [robot_state_publisher]: got segment arm_gripper_link
+[robot_state_publisher-1] [INFO] [1796903713.393754879] [robot_state_publisher]: got segment arm_shoulder_link
+[robot_state_publisher-1] [INFO] [1796903713.393761784] [robot_state_publisher]: got segment arm_tool0
+[robot_state_publisher-1] [INFO] [1796903713.393769444] [robot_state_publisher]: got segment arm_upper_arm_link
+[robot_state_publisher-1] [INFO] [1796903713.393776573] [robot_state_publisher]: got segment arm_wrist_1_link
+[robot_state_publisher-1] [INFO] [1796903713.393784160] [robot_state_publisher]: got segment arm_wrist_2_link
+[robot_state_publisher-1] [INFO] [1796903713.393791868] [robot_state_publisher]: got segment arm_wrist_3_link
+[robot_state_publisher-1] [INFO] [1796903713.393799432] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1796903713.393807246] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1796903713.393815152] [robot_state_publisher]: got segment default_mount
+[robot_state_publisher-1] [INFO] [1796903713.393825764] [robot_state_publisher]: got segment front_bumper_mount
+[robot_state_publisher-1] [INFO] [1796903713.393833681] [robot_state_publisher]: got segment front_left_wheel
+[robot_state_publisher-1] [INFO] [1796903713.393841612] [robot_state_publisher]: got segment front_right_wheel
+[robot_state_publisher-1] [INFO] [1796903713.393849627] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-1] [INFO] [1796903713.393857563] [robot_state_publisher]: got segment inertial_link
+[robot_state_publisher-1] [INFO] [1796903713.393865246] [robot_state_publisher]: got segment lidar_link
+[robot_state_publisher-1] [INFO] [1796903713.393872573] [robot_state_publisher]: got segment rear_bumper_mount
+[robot_state_publisher-1] [INFO] [1796903713.393880242] [robot_state_publisher]: got segment rear_left_wheel
+[robot_state_publisher-1] [INFO] [1796903713.393888099] [robot_state_publisher]: got segment rear_right_wheel
+[robot_state_publisher-1] [INFO] [1796903713.393895877] [robot_state_publisher]: got segment top_chassis_link
+[create-3] [INFO] [1796903713.404255304] [ros_gz_sim]: Requesting list of world names.
+[aruco_grasp_node-12] [INFO] [1796903713.408224854] [aruco_grasp_node]: Grasp steps on /arm/grasp_step: approach, grasp, attach, lift, place, lower, release
+[parameter_bridge-6] [INFO] [1796903713.410788772] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/arm/gripper/wall_1/attach (std_msgs/msg/Empty) -> /arm/gripper/wall_1/attach (ignition.msgs.Empty)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.413607251] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/arm/gripper/wall_1/detach (std_msgs/msg/Empty) -> /arm/gripper/wall_1/detach (ignition.msgs.Empty)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.414700712] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arm/gripper/wall_1/state (ignition.msgs.StringMsg) -> /arm/gripper/wall_1/state (std_msgs/msg/String)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796903713.415643788] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/platform/scan (ignition.msgs.LaserScan) -> /platform/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.417534476] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/wall_1/pose (ignition.msgs.Pose) -> /model/wall_1/pose (geometry_msgs/msg/Pose)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.419338152] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/arm/gripper/wall_2/attach (std_msgs/msg/Empty) -> /arm/gripper/wall_2/attach (ignition.msgs.Empty)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.422381385] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/arm/gripper/wall_2/detach (std_msgs/msg/Empty) -> /arm/gripper/wall_2/detach (ignition.msgs.Empty)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796903713.423978267] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arm/camera/image (ignition.msgs.Image) -> /arm/camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.424709573] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arm/gripper/wall_2/state (ignition.msgs.StringMsg) -> /arm/gripper/wall_2/state (std_msgs/msg/String)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.425324523] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/wall_2/pose (ignition.msgs.Pose) -> /model/wall_2/pose (geometry_msgs/msg/Pose)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796903713.425619757] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arm/camera/depth_image (ignition.msgs.Image) -> /arm/camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796903713.426419305] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arm/camera/camera_info (ignition.msgs.CameraInfo) -> /arm/camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796903713.427149045] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/platform/imu (ignition.msgs.IMU) -> /platform/imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1796903713.429095827] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/platform/ground_truth (ignition.msgs.Odometry) -> /platform/ground_truth (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.429440259] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/arm/gripper/wall_3/attach (std_msgs/msg/Empty) -> /arm/gripper/wall_3/attach (ignition.msgs.Empty)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.433272631] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/arm/gripper/wall_3/detach (std_msgs/msg/Empty) -> /arm/gripper/wall_3/detach (ignition.msgs.Empty)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.435330144] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/arm/gripper/wall_3/state (ignition.msgs.StringMsg) -> /arm/gripper/wall_3/state (std_msgs/msg/String)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1796903713.437492503] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/wall_3/pose (ignition.msgs.Pose) -> /model/wall_3/pose (geometry_msgs/msg/Pose)] (Lazy 0)
+[single-10] [INFO] [1796903713.458745896] [aruco_single]: Threshold method: THRESH_ADAPTIVE
+[single-10] [INFO] [1796903713.459052051] [aruco_single]: Marker size min: 0.02 of image area
+[single-10] [INFO] [1796903713.459097987] [aruco_single]: Detection mode: 
+[ros2_kdl_node-9] KDL robot model created
+[ros2_kdl_node-9] with 6 joints
+[ros2_kdl_node-9] and 11 segments
+[ros2_kdl_node-9] [INFO] [1796903713.462480849] [ros2_kdl_node]: No data received yet! ...
+[single-10] [INFO] [1796903713.489538639] [aruco_single]: ArUco node started with marker size of 0.080000 m and marker id to track: 201
+[single-10] [INFO] [1796903713.489572639] [aruco_single]: ArUco node will publish pose to TF with arm_base_link as parent and aruco_marker_frame as child.
+[single-10] [INFO] [1796903713.489580076] [aruco_single]: Setup of aruco_simple node is successful!
+[wall_detector_node-11] [INFO] [1796903713.504481030] [wall_detector_node]: Wall detection from the depth image (PCL): pose on wall_detector/pose, from afar on wall_detector/far
+[ign gazebo-2] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-user'
+[create-3] [INFO] [1796903715.469257686] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[create-3] [INFO] [1796903715.568621941] [ros_gz_sim]: Requested creation of entity.
+[create-3] [INFO] [1796903715.568668496] [ros_gz_sim]: OK creation of entity.
+[INFO] [create-3]: process has finished cleanly [pid 10632]
+[INFO] [start_simulation.py-13]: process started with pid [10823]
+[ign gazebo-2] [INFO] [1796903715.794926420] [GazeboSimROS2ControlPlugin]: robot_param_node is robot_state_publisher
+[ign gazebo-2] [INFO] [1796903715.794963586] [GazeboSimROS2ControlPlugin]: robot_param_node is robot_description
+[ign gazebo-2] [INFO] [1796903715.936855008] [gz_ros2_control]: connected to service!! robot_state_publisher asking for robot_description
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/renderD129: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/card2: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/card1: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] [INFO] [1796903716.891378001] [gz_ros2_control]: Received URDF from param server
+[ign gazebo-2] [INFO] [1796903716.897735737] [gz_ros2_control]: The position_proportional_gain has been set to: 0.1
+[ign gazebo-2] [INFO] [1796903716.897852519] [gz_ros2_control]: Loading joint: front_left_wheel_joint
+[ign gazebo-2] [INFO] [1796903716.897874957] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.897886997] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.897897710] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.897906446] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.897914861] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.897944408] [gz_ros2_control]: Loading joint: rear_left_wheel_joint
+[ign gazebo-2] [INFO] [1796903716.897959000] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.897971974] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.897983256] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.897991318] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.898002854] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.898027918] [gz_ros2_control]: Loading joint: front_right_wheel_joint
+[ign gazebo-2] [INFO] [1796903716.898069169] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.898082565] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.898089116] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.898094458] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.898099387] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.898112227] [gz_ros2_control]: Loading joint: rear_right_wheel_joint
+[ign gazebo-2] [INFO] [1796903716.898118594] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.898123843] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.898128635] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.898133410] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.898138057] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.898705458] [gz_ros2_control]: Loading sensor: base_imu
+[ign gazebo-2] [INFO] [1796903716.898741394] [gz_ros2_control]: 	State:
+[ign gazebo-2] [WARN] [1796903716.898754869] [gz_ros2_control]: IMU sensor 'base_imu' not found in hardware_info, skipping.
+[ign gazebo-2] [INFO] [1796903716.899309151] [resource_manager]: Initialize hardware 'a200_hardware' 
+[ign gazebo-2] [WARN] [1796903716.899360972] [gz_ros2_control]: The ign_ros2_control plugin got renamed to gz_ros2_control.
+[ign gazebo-2] Update the <ros2_control> tag and gazebo plugin to
+[ign gazebo-2] <hardware>
+[ign gazebo-2]   <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+[ign gazebo-2] </hardware>
+[ign gazebo-2] <gazebo>
+[ign gazebo-2]   <plugin filename="gz_ros2_control-system"name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+[ign gazebo-2]     ...
+[ign gazebo-2]   </plugin>
+[ign gazebo-2] </gazebo>
+[ign gazebo-2] [INFO] [1796903716.899426940] [resource_manager]: Successful initialization of hardware 'a200_hardware'
+[ign gazebo-2] [INFO] [1796903716.899494044] [resource_manager]: 'configure' hardware 'a200_hardware' 
+[ign gazebo-2] [INFO] [1796903716.899503452] [gz_ros2_control]: System Successfully configured!
+[ign gazebo-2] [INFO] [1796903716.899522200] [resource_manager]: Successful 'configure' of hardware 'a200_hardware'
+[ign gazebo-2] [INFO] [1796903716.899532915] [resource_manager]: 'activate' hardware 'a200_hardware' 
+[ign gazebo-2] [INFO] [1796903716.899548946] [resource_manager]: Successful 'activate' of hardware 'a200_hardware'
+[ign gazebo-2] [INFO] [1796903716.899889295] [gz_ros2_control]: The position_proportional_gain has been set to: 0.1
+[ign gazebo-2] [INFO] [1796903716.899940068] [gz_ros2_control]: Loading joint: arm_shoulder_pan_joint
+[ign gazebo-2] [INFO] [1796903716.899954135] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.899970665] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.899983449] [gz_ros2_control]: 			 found initial value: 0.000000
+[ign gazebo-2] [INFO] [1796903716.899994920] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.900008034] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900018711] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.900030698] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900062096] [gz_ros2_control]: Loading joint: arm_shoulder_lift_joint
+[ign gazebo-2] [INFO] [1796903716.900077086] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.900088704] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.900100419] [gz_ros2_control]: 			 found initial value: -1.570000
+[ign gazebo-2] [INFO] [1796903716.900113335] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.900125298] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900158137] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.900171752] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900193963] [gz_ros2_control]: Loading joint: arm_elbow_joint
+[ign gazebo-2] [INFO] [1796903716.900207439] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.900219332] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.900231110] [gz_ros2_control]: 			 found initial value: 1.570000
+[ign gazebo-2] [INFO] [1796903716.900246000] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.900260954] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900286588] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.900302123] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900333250] [gz_ros2_control]: Loading joint: arm_wrist_1_joint
+[ign gazebo-2] [INFO] [1796903716.900353774] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.900368899] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.900378623] [gz_ros2_control]: 			 found initial value: -1.570000
+[ign gazebo-2] [INFO] [1796903716.900395143] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.900410975] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900424206] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.900435010] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900462185] [gz_ros2_control]: Loading joint: arm_wrist_2_joint
+[ign gazebo-2] [INFO] [1796903716.900474071] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.900482470] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.900492061] [gz_ros2_control]: 			 found initial value: -1.570000
+[ign gazebo-2] [INFO] [1796903716.900508223] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.900522050] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900534858] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.900544787] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900575702] [gz_ros2_control]: Loading joint: arm_wrist_3_joint
+[ign gazebo-2] [INFO] [1796903716.900590654] [gz_ros2_control]: 	State:
+[ign gazebo-2] [INFO] [1796903716.900604234] [gz_ros2_control]: 		 position
+[ign gazebo-2] [INFO] [1796903716.900618866] [gz_ros2_control]: 			 found initial value: 1.570000
+[ign gazebo-2] [INFO] [1796903716.900636613] [gz_ros2_control]: 		 velocity
+[ign gazebo-2] [INFO] [1796903716.900670726] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900715311] [gz_ros2_control]: 	Command:
+[ign gazebo-2] [INFO] [1796903716.900729441] [gz_ros2_control]: 		 effort
+[ign gazebo-2] [INFO] [1796903716.900749140] [gz_ros2_control]: Loading sensor: base_imu
+[ign gazebo-2] [INFO] [1796903716.900756393] [gz_ros2_control]: 	State:
+[ign gazebo-2] [WARN] [1796903716.900767326] [gz_ros2_control]: IMU sensor 'base_imu' not found in hardware_info, skipping.
+[ign gazebo-2] [INFO] [1796903716.900800849] [resource_manager]: Initialize hardware 'arm_hardware' 
+[ign gazebo-2] [WARN] [1796903716.900820842] [gz_ros2_control]: The ign_ros2_control plugin got renamed to gz_ros2_control.
+[ign gazebo-2] Update the <ros2_control> tag and gazebo plugin to
+[ign gazebo-2] <hardware>
+[ign gazebo-2]   <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+[ign gazebo-2] </hardware>
+[ign gazebo-2] <gazebo>
+[ign gazebo-2]   <plugin filename="gz_ros2_control-system"name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+[ign gazebo-2]     ...
+[ign gazebo-2]   </plugin>
+[ign gazebo-2] </gazebo>
+[ign gazebo-2] [INFO] [1796903716.900831503] [resource_manager]: Successful initialization of hardware 'arm_hardware'
+[ign gazebo-2] [INFO] [1796903716.900859104] [resource_manager]: 'configure' hardware 'arm_hardware' 
+[ign gazebo-2] [INFO] [1796903716.900863423] [gz_ros2_control]: System Successfully configured!
+[ign gazebo-2] [INFO] [1796903716.900870948] [resource_manager]: Successful 'configure' of hardware 'arm_hardware'
+[ign gazebo-2] [INFO] [1796903716.900877846] [resource_manager]: 'activate' hardware 'arm_hardware' 
+[ign gazebo-2] [INFO] [1796903716.900882862] [resource_manager]: Successful 'activate' of hardware 'arm_hardware'
+[ign gazebo-2] [INFO] [1796903716.900886987] [gz_ros2_control]: Loading controller_manager
+[ign gazebo-2] [INFO] [1796903716.981148877] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ign gazebo-2] [INFO] [1796903717.001404385] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[ign gazebo-2] [INFO] [1796903717.001620504] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ign gazebo-2] [INFO] [1796903717.011989505] [controller_manager]: Loading controller 'platform_velocity_controller'
+[ign gazebo-2] [INFO] [1796903717.035658985] [controller_manager]: Configuring controller 'platform_velocity_controller'
+[ign gazebo-2] [INFO] [1796903717.043439246] [controller_manager]: Loading controller 'arm_effort_controller'
+[ign gazebo-2] [INFO] [1796903717.059759216] [controller_manager]: Configuring controller 'arm_effort_controller'
+[ign gazebo-2] [INFO] [1796903717.061369702] [arm_effort_controller]: configure successful
+[parameter_bridge-6] [INFO] [1796903717.063544543] [ros_gz_bridge]: Passing message from ROS std_msgs/msg/Empty to Gazebo gz.msgs.Empty (showing msg only once per type)
+[ign gazebo-2] [WARN] [1796903717.137897973] [gz_ros2_control]:  Desired controller update period (0.002 s) is slower than the gazebo simulation period (0 s).
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/renderD129: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/card2: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] libEGL warning: failed to open /dev/dri/card1: Permission denied
+[ign gazebo-2] 
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SystemPaths.cc:474] [0m[1;31mCould not resolve file [[0m[1;31mcardboard_box.png[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [INFO] [1796903718.506454214] [arm_effort_controller]: activate successful
+[ros2_kdl_node-9] The initial EE pose is: 
+[ros2_kdl_node-9] [[   -0.999999,-0.000795692,-0.000796327;
+[ros2_kdl_node-9]  -0.000796326,    0.999999, 0.000796327;
+[ros2_kdl_node-9]   0.000795693,  0.00079696,   -0.999999]
+[ros2_kdl_node-9] [    0.492143,    0.133395,    0.467821]]
+[ros2_kdl_node-9] The inverse kinematics returned: 
+[ros2_kdl_node-9] 7.72212e-20
+[ros2_kdl_node-9]       -1.57
+[ros2_kdl_node-9]        1.57
+[ros2_kdl_node-9]       -1.57
+[ros2_kdl_node-9]       -1.57
+[ros2_kdl_node-9]        1.57
+[ros2_kdl_node-9] [INFO] [1796903718.514545428] [ros2_kdl_node]: Trajectory End Position set to: [0.550000, 0.000000, 0.620000]
+[ros2_kdl_node-9] [INFO] [1796903718.514600583] [ros2_kdl_node]: No initial motion: holding the home pose, waiting for goals on /arm/goal_pose
+[ros2_kdl_node-9] [INFO] [1796903718.515452059] [ros2_kdl_node]: Starting trajectory execution ...
+[start_simulation.py-13] [INFO] [1796903718.534907242] [simulation_starter]: Simulation started, controllers active
+[INFO] [start_simulation.py-13]: process has finished cleanly [pid 10823]
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://forklift/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SystemPaths.cc:474] [0m[1;31mCould not resolve file [[0m[1;31mcardboard_box.png[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_rack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://picking_shelves/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshManager.cc:120] [0m[1;31mInvalid mesh filename extension[[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m
+[ign gazebo-2] [1;31m[GUI] [Err] [MeshDescriptor.cc:56] [0m[1;31mMesh manager can't find mesh named [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:562] [0m[1;31mCannot load null mesh [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [Ogre2MeshFactory.cc:125] [0m[1;31mFailed to get Ogre item for [[0m[1;31mmodel://pallet_jack/base_visual.glb[0m[1;31m][0m[1;31m[0m
+[ign gazebo-2] [1;31m[GUI] [Err] [SceneManager.cc:404] [0m[1;31mFailed to load geometry for visual: [0m[1;31mvisual[0m[1;31m[0m
+[wall_detector_node-11] [WARN] [1796903720.605437111] [wall_detector_node]: Object with a top of 0.637 x 0.043 m at 0.275 m: not the wall, or seen only in part
+[ign gazebo-2] [1;32mMsg[0m [NameManager::issueNewName] (Skeleton::Joint | husky_ur) The name [fixed] is a duplicate, so it has been renamed to [fixed(1)]
+[ign gazebo-2] [1;32mMsg[0m [NameManager::issueNewName] (Skeleton::N4dart8dynamics9ShapeNodeE | husky_ur) The name [link:collision] is a duplicate, so it has been renamed to [link:collision(1)]
+[ign gazebo-2] [1;32mMsg[0m [NameManager::issueNewName] (Skeleton::Joint | husky_ur) The name [fixed] is a duplicate, so it has been renamed to [fixed(2)]
+[ign gazebo-2] [1;32mMsg[0m [NameManager::issueNewName] (Skeleton::N4dart8dynamics9ShapeNodeE | husky_ur) The name [link:collision] is a duplicate, so it has been renamed to [link:collision(2)]
+[wall_detector_node-11] [WARN] [1796903722.803848325] [wall_detector_node]: Object with a top of 0.058 x 0.057 m at 0.248 m: not the wall, or seen only in part
+[wall_detector_node-11] [WARN] [1796903725.001339732] [wall_detector_node]: Object with a top of 0.058 x 0.057 m at 0.248 m: not the wall, or seen only in part
+[wall_detector_node-11] [WARN] [1796903727.301454865] [wall_detector_node]: Object with a top of 0.058 x 0.057 m at 0.248 m: not the wall, or seen only in part
+[INFO] [sync_slam_toolbox_node-14]: process started with pid [10988]
+[INFO] [controller_server-15]: process started with pid [10990]
+[INFO] [smoother_server-16]: process started with pid [10992]
+[INFO] [planner_server-17]: process started with pid [10994]
+[INFO] [behavior_server-18]: process started with pid [10996]
+[INFO] [bt_navigator-19]: process started with pid [10998]
+[INFO] [waypoint_follower-20]: process started with pid [11000]
+[INFO] [velocity_smoother-21]: process started with pid [11002]
+[INFO] [lifecycle_manager-22]: process started with pid [11004]
+[INFO] [cmd_vel_relay.py-23]: process started with pid [11006]
+[INFO] [rviz2-24]: process started with pid [11008]
+[INFO] [laser_align_node-25]: process started with pid [11010]
+[INFO] [mission_coordinator.py-26]: process started with pid [11016]
+[lifecycle_manager-22] [INFO] [1796903728.856483022] [lifecycle_manager_navigation]: Creating
+[behavior_server-18] [INFO] [1796903728.872723743] [behavior_server]: 
+[behavior_server-18] 	behavior_server lifecycle node launched. 
+[behavior_server-18] 	Waiting on external lifecycle transitions to activate
+[behavior_server-18] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[velocity_smoother-21] [INFO] [1796903728.877505296] [velocity_smoother]: 
+[velocity_smoother-21] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-21] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-22] [INFO] [1796903728.879922253] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[waypoint_follower-20] [INFO] [1796903728.890561400] [waypoint_follower]: 
+[waypoint_follower-20] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-20] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-20] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-20] [INFO] [1796903728.893383448] [waypoint_follower]: Creating
+[planner_server-17] [INFO] [1796903728.896727658] [planner_server]: 
+[planner_server-17] 	planner_server lifecycle node launched. 
+[planner_server-17] 	Waiting on external lifecycle transitions to activate
+[planner_server-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-17] [INFO] [1796903728.913419876] [planner_server]: Creating
+[sync_slam_toolbox_node-14] [INFO] [1796903728.935755045] [slam]: Node using stack size 40000000
+[smoother_server-16] [INFO] [1796903728.939456721] [smoother_server]: 
+[smoother_server-16] 	smoother_server lifecycle node launched. 
+[smoother_server-16] 	Waiting on external lifecycle transitions to activate
+[smoother_server-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-16] [INFO] [1796903728.957100108] [smoother_server]: Creating smoother server
+[laser_align_node-25] [INFO] [1796903728.982168994] [laser_align_node]: Waiting for alignment goals on /platform/align_base
+[laser_align_node-25] [WARN] [1796903728.983095474] [laser_align_node]: Pose of lidar_link in base_footprint not available: "base_footprint" passed to lookupTransform argument target_frame does not exist. 
+[controller_server-15] [INFO] [1796903728.986305742] [controller_server]: 
+[controller_server-15] 	controller_server lifecycle node launched. 
+[controller_server-15] 	Waiting on external lifecycle transitions to activate
+[controller_server-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-19] [INFO] [1796903729.000947357] [bt_navigator]: 
+[bt_navigator-19] 	bt_navigator lifecycle node launched. 
+[bt_navigator-19] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-19] [INFO] [1796903729.001202229] [bt_navigator]: Creating
+[controller_server-15] [INFO] [1796903729.013827648] [controller_server]: Creating controller server
+[rviz2-24] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-user'
+[controller_server-15] [INFO] [1796903729.134518069] [local_costmap.local_costmap]: 
+[controller_server-15] 	local_costmap lifecycle node launched. 
+[controller_server-15] 	Waiting on external lifecycle transitions to activate
+[controller_server-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-15] [INFO] [1796903729.143597407] [local_costmap.local_costmap]: Creating Costmap
+[planner_server-17] [INFO] [1796903729.157428662] [global_costmap.global_costmap]: 
+[planner_server-17] 	global_costmap lifecycle node launched. 
+[planner_server-17] 	Waiting on external lifecycle transitions to activate
+[planner_server-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-17] [INFO] [1796903729.163693816] [global_costmap.global_costmap]: Creating Costmap
+[sync_slam_toolbox_node-14] [INFO] [1796903729.243954307] [slam]: Using solver plugin solver_plugins::CeresSolver
+[sync_slam_toolbox_node-14] [INFO] [1796903729.249083904] [slam]: CeresSolver: Using HuberLoss loss function.
+[sync_slam_toolbox_node-14] [INFO] [1796903729.249134921] [slam]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[lifecycle_manager-22] [INFO] [1796903729.329553296] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-22] [INFO] [1796903729.329623989] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-15] [INFO] [1796903729.330117822] [controller_server]: Configuring controller interface
+[controller_server-15] [INFO] [1796903729.330924372] [controller_server]: getting goal checker plugins..
+[controller_server-15] [INFO] [1796903729.334725485] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-15] [INFO] [1796903729.334842377] [local_costmap.local_costmap]: Configuring
+[controller_server-15] [INFO] [1796903729.362955989] [local_costmap.local_costmap]: Using plugin "static_layer"
+[controller_server-15] [INFO] [1796903729.369929253] [local_costmap.local_costmap]: Subscribing to the map topic (/map) with transient local durability
+[controller_server-15] [INFO] [1796903729.374158878] [local_costmap.local_costmap]: Initialized plugin "static_layer"
+[controller_server-15] [INFO] [1796903729.374205069] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-15] [INFO] [1796903729.376896790] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-15] [INFO] [1796903729.388593684] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-15] [INFO] [1796903729.390719745] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-15] [INFO] [1796903729.397577070] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-15] [INFO] [1796903729.434818736] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-15] [INFO] [1796903729.436117802] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-15] [INFO] [1796903729.436897599] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-15] [INFO] [1796903729.438478425] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-15] [INFO] [1796903729.456165126] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-22] [INFO] [1796903729.488125413] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-16] [INFO] [1796903729.488933670] [smoother_server]: Configuring smoother server
+[smoother_server-16] [INFO] [1796903729.549791659] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-16] [INFO] [1796903729.550344509] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-22] [INFO] [1796903729.583212382] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-17] [INFO] [1796903729.583931280] [planner_server]: Configuring
+[planner_server-17] [INFO] [1796903729.583993527] [global_costmap.global_costmap]: Configuring
+[planner_server-17] [INFO] [1796903729.607172764] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-17] [INFO] [1796903729.614530475] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-17] [INFO] [1796903729.618222223] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-17] [INFO] [1796903729.618267060] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-17] [INFO] [1796903729.619876587] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-17] [INFO] [1796903729.628535282] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-17] [INFO] [1796903729.628696222] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-17] [INFO] [1796903729.630484359] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[sync_slam_toolbox_node-14] [WARN] [1796903729.635458903] [slam]: minimum laser range setting (0.1 m) exceeds the capabilities of the used Lidar (0.1 m)
+[planner_server-17] [INFO] [1796903729.660173317] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-17] [INFO] [1796903729.660231252] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-17] [INFO] [1796903729.666038399] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-22] [INFO] [1796903729.699099034] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-18] [INFO] [1796903729.700136713] [behavior_server]: Configuring
+[behavior_server-18] [INFO] [1796903729.722320473] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-18] [INFO] [1796903729.724584156] [behavior_server]: Configuring spin
+[behavior_server-18] [INFO] [1796903729.740151817] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-18] [INFO] [1796903729.741914483] [behavior_server]: Configuring backup
+[behavior_server-18] [INFO] [1796903729.766365419] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[behavior_server-18] [INFO] [1796903729.769913637] [behavior_server]: Configuring drive_on_heading
+[behavior_server-18] [INFO] [1796903729.799311036] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-18] [INFO] [1796903729.800903258] [behavior_server]: Configuring wait
+[behavior_server-18] [INFO] [1796903729.814972419] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[behavior_server-18] [INFO] [1796903729.818690812] [behavior_server]: Configuring assisted_teleop
+[lifecycle_manager-22] [INFO] [1796903729.835907511] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-19] [INFO] [1796903729.836156702] [bt_navigator]: Configuring
+[rviz2-24] [INFO] [1796903730.066810753] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-24] [INFO] [1796903730.067041513] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[lifecycle_manager-22] [INFO] [1796903730.079570326] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-20] [INFO] [1796903730.080855511] [waypoint_follower]: Configuring
+[waypoint_follower-20] [INFO] [1796903730.122531512] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[rviz2-24] [INFO] [1796903730.125040148] [rviz2]: Stereo is NOT SUPPORTED
+[lifecycle_manager-22] [INFO] [1796903730.126766745] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-21] [INFO] [1796903730.129195710] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-22] [INFO] [1796903730.138707249] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-15] [INFO] [1796903730.139032601] [controller_server]: Activating
+[controller_server-15] [INFO] [1796903730.139178396] [local_costmap.local_costmap]: Activating
+[controller_server-15] [INFO] [1796903730.139204735] [local_costmap.local_costmap]: Checking transform
+[controller_server-15] [INFO] [1796903730.139416866] [local_costmap.local_costmap]: start
+[controller_server-15] [INFO] [1796903730.290928245] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-15] [INFO] [1796903730.290984168] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1796903730.402253509] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-22] [INFO] [1796903730.402353431] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-16] [INFO] [1796903730.402794653] [smoother_server]: Activating
+[smoother_server-16] [INFO] [1796903730.402846837] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1796903730.516233271] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-22] [INFO] [1796903730.516306191] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-17] [INFO] [1796903730.516824279] [planner_server]: Activating
+[planner_server-17] [INFO] [1796903730.516885281] [global_costmap.global_costmap]: Activating
+[planner_server-17] [INFO] [1796903730.516902337] [global_costmap.global_costmap]: Checking transform
+[planner_server-17] [INFO] [1796903730.517100984] [global_costmap.global_costmap]: start
+[wall_detector_node-11] [WARN] [1796903730.586557374] [wall_detector_node]: Object with a top of 0.058 x 0.057 m at 0.248 m: not the wall, or seen only in part
+[planner_server-17] [INFO] [1796903730.769214910] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-17] [INFO] [1796903730.775234531] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1796903730.884115002] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-22] [INFO] [1796903730.884170874] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-18] [INFO] [1796903730.884764209] [behavior_server]: Activating
+[behavior_server-18] [INFO] [1796903730.884857336] [behavior_server]: Activating spin
+[behavior_server-18] [INFO] [1796903730.884902818] [behavior_server]: Activating backup
+[behavior_server-18] [INFO] [1796903730.884928254] [behavior_server]: Activating drive_on_heading
+[behavior_server-18] [INFO] [1796903730.884956170] [behavior_server]: Activating wait
+[behavior_server-18] [INFO] [1796903730.884972253] [behavior_server]: Activating assisted_teleop
+[behavior_server-18] [INFO] [1796903730.885011128] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1796903730.992932578] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-22] [INFO] [1796903730.992994260] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-19] [INFO] [1796903730.993476877] [bt_navigator]: Activating
+[rviz2-24] [INFO] [1796903731.116585852] [rviz2]: Trying to create a map of size 480 x 480 using 1 swatches
+[bt_navigator-19] [INFO] [1796903731.131768131] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[rviz2-24] [INFO] [1796903731.196549779] [rviz2]: Trying to create a map of size 200 x 200 using 1 swatches
+[lifecycle_manager-22] [INFO] [1796903731.249401213] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-22] [INFO] [1796903731.249468762] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-20] [INFO] [1796903731.250027783] [waypoint_follower]: Activating
+[waypoint_follower-20] [INFO] [1796903731.250085073] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[mission_coordinator.py-26] [INFO] [1796903731.293319347] [mission_coordinator]: smoother_server/get_state service not available, waiting...
+[lifecycle_manager-22] [INFO] [1796903731.363868691] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-22] [INFO] [1796903731.363925283] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-21] [INFO] [1796903731.364567990] [velocity_smoother]: Activating
+[velocity_smoother-21] [INFO] [1796903731.364668152] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[controller_server-15] [INFO] [1796903731.366859992] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 109 X 201 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903731.368521559] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 109 X 201 at 0.050000 m/pix
+[rviz2-24] [INFO] [1796903731.397173979] [rviz2]: Trying to create a map of size 109 x 201 using 1 swatches
+[lifecycle_manager-22] [INFO] [1796903731.480017078] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-22] [INFO] [1796903731.480086255] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-22] [INFO] [1796903731.480133275] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[mission_coordinator.py-26] [INFO] [1796903732.296862144] [mission_coordinator]: smoother_server/get_state service not available, waiting...
+[wall_detector_node-11] [WARN] [1796903733.829574599] [wall_detector_node]: Object with a top of 0.058 x 0.057 m at 0.248 m: not the wall, or seen only in part
+[mission_coordinator.py-26] [INFO] [1796903736.568646088] [mission_coordinator]: Nav2 is ready for use!
+[mission_coordinator.py-26] [INFO] [1796903736.569323259] [mission_coordinator]: Waiting for the action server align_base...
+[mission_coordinator.py-26] [INFO] [1796903736.571209672] [mission_coordinator]: Waiting for the action server move_arm...
+[mission_coordinator.py-26] [INFO] [1796903736.572358631] [mission_coordinator]: Waiting for the action server grasp_step...
+[ros2_kdl_node-9] [INFO] [1796903736.574191996] [ros2_kdl_node]: New goal: [0.400000, 0.000000, 0.450000], rotation of 70.0 deg
+[ros2_kdl_node-9] [INFO] [1796903736.575201123] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903736.638247298] [wall_detector_node]: Object with a top of 0.059 x 0.058 m at 0.248 m: not the wall, or seen only in part
+[wall_detector_node-11] [WARN] [1796903737.032827623] [wall_detector_node]: Nothing above the floor
+[ros2_kdl_node-9] [INFO] [1796903738.182213208] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.102, max 0.214, final 0.148. Orientation error [mrad]: mean 0.421, max 1.113, final 0.465
+[mission_coordinator.py-26] [INFO] [1796903738.184019342] [mission_coordinator]: Arm to travel: Motion completed (2.5 s)
+[mission_coordinator.py-26] [INFO] [1796903738.184896930] [mission_coordinator]: Initial scan: turning on the spot by 6.28 rad
+[mission_coordinator.py-26] [INFO] [1796903738.186285915] [mission_coordinator]: Spinning to angle 6.2832....
+[behavior_server-18] [INFO] [1796903738.190078693] [behavior_server]: Running spin
+[behavior_server-18] [INFO] [1796903738.190326851] [behavior_server]: Turning 6.28 for spin behavior.
+[wall_detector_node-11] [WARN] [1796903739.012804463] [wall_detector_node]: Object of the size of the wall at [3.03, 1.74], but only 0% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903740.477746981] [wall_detector_node]: Object with a top of 0.379 x 0.233 m at 0.449 m: not the wall, or seen only in part
+[wall_detector_node-11] [INFO] [1796903740.482535613] [wall_detector_node]: Wall seen from afar at [3.20, -1.47], yaw -0.10 rad, 3.52 m from the arm base (top at 0.361 m, 566 points, at least 81, 98% red)
+[mission_coordinator.py-26] [INFO] [1796903740.511364233] [mission_coordinator]: Wall seen by the camera at (2.20, 3.03), yaw 1.25 rad, in the map frame
+[mission_coordinator.py-26] [INFO] [1796903740.512777679] [mission_coordinator]: Wall seen by the camera at (5.11, 6.37), yaw 0.32 rad, in the map frame
+[wall_detector_node-11] [WARN] [1796903744.840597716] [wall_detector_node]: Object with a top of 1.378 x 0.592 m at 0.581 m: not the wall, or seen only in part
+[rviz2-24] [INFO] [1796903745.146933523] [rviz2]: Message Filter dropping message: frame 'odom' at time 10.224 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-24] [INFO] [1796903745.287289413] [rviz2]: Message Filter dropping message: frame 'lidar_link' at time 10.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[behavior_server-18] [INFO] [1796903747.790571373] [behavior_server]: spin completed successfully
+[mission_coordinator.py-26] [INFO] [1796903747.794175724] [mission_coordinator]: Initial scan completed (21.9 s)
+[mission_coordinator.py-26] [INFO] [1796903747.795684162] [mission_coordinator]: Navigating to goal: 10.3 0.0...
+[bt_navigator-19] [INFO] [1796903747.796960773] [bt_navigator]: Begin navigating from current location (-0.00, 0.00) to (10.30, 0.00)
+[controller_server-15] [INFO] [1796903747.818412660] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-15] [WARN] [1796903747.818505021] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[mission_coordinator.py-26] [INFO] [1796903747.901263697] [mission_coordinator]: Canceling current task.
+[controller_server-15] [INFO] [1796903747.918685615] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-15] [INFO] [1796903747.918761460] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-19] [INFO] [1796903747.919847144] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-19] [INFO] [1796903747.920100454] [bt_navigator]: Goal canceled
+[mission_coordinator.py-26] [INFO] [1796903747.923878520] [mission_coordinator]: Wall in the scan at (2.17, 2.97), confirmed by the camera: goal canceled
+[mission_coordinator.py-26] [WARN] [1796903747.924843405] [mission_coordinator]: Path to the goal blocked: goal canceled
+[mission_coordinator.py-26] [INFO] [1796903747.925761510] [mission_coordinator]: Obstacle 1 at (2.17, 2.97) in the map frame, 3.68 m from the base (21.9 s)
+[mission_coordinator.py-26] [INFO] [1796903747.928689446] [mission_coordinator]: Waypoint 1.50 m in front of the wall, 1.44 m from the closest obstacle
+[mission_coordinator.py-26] [INFO] [1796903747.929558208] [mission_coordinator]: Navigating to goal: 1.7472068268784589 1.5307856840145546...
+[bt_navigator-19] [INFO] [1796903747.930140916] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (1.75, 1.53)
+[controller_server-15] [INFO] [1796903747.950698951] [controller_server]: Received a goal, begin computing control effort.
+[wall_detector_node-11] [WARN] [1796903748.220315089] [wall_detector_node]: Object with a top of 4.831 x 0.173 m at 0.986 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903749.050833850] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903749.243488355] [wall_detector_node]: Object of the size of the wall at [6.80, 3.94], but only 0% of it is red: not a removable wall
+[rviz2-24] [INFO] [1796903749.381813941] [rviz2]: Trying to create a map of size 128 x 201 using 1 swatches
+[controller_server-15] [INFO] [1796903749.439711863] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 128 X 201 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903749.517396079] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 128 X 201 at 0.050000 m/pix
+[wall_detector_node-11] [INFO] [1796903749.845340316] [wall_detector_node]: Wall seen from afar at [2.99, 1.37], yaw 0.72 rad, 3.29 m from the arm base (top at 0.360 m, 495 points, at least 93, 50% red)
+[controller_server-15] [INFO] [1796903750.050829809] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903751.050836971] [controller_server]: Passing new path to controller.
+[rviz2-24] [INFO] [1796903751.399283404] [rviz2]: Trying to create a map of size 143 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903751.439604189] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 143 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903751.517495624] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 143 X 235 at 0.050000 m/pix
+[wall_detector_node-11] [WARN] [1796903751.545555965] [wall_detector_node]: Object with a top of 2.182 x 0.096 m at 0.964 m: not the wall, or seen only in part
+[wall_detector_node-11] [INFO] [1796903751.558321300] [wall_detector_node]: Wall at [2.3278, 0.6036, 0.0028], yaw 0.413 rad, top 0.399 x 0.105 m at 0.359 m (22 objects, 173 top points)
+[controller_server-15] [INFO] [1796903752.150836348] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903752.391858757] [wall_detector_node]: Object of the size of the wall at [6.94, 4.38], but only 0% of it is red: not a removable wall
+[wall_detector_node-11] [INFO] [1796903753.069088467] [wall_detector_node]: Wall seen from afar at [1.55, 0.61], yaw 0.46 rad, 1.66 m from the arm base (top at 0.358 m, 2407 points, at least 422, 95% red)
+[controller_server-15] [INFO] [1796903753.150835269] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903753.439585643] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 143 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903753.517372491] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 143 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903754.150941002] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903754.351227192] [controller_server]: Reached the goal!
+[bt_navigator-19] [INFO] [1796903754.390709060] [bt_navigator]: Goal succeeded
+[mission_coordinator.py-26] [INFO] [1796903754.393758116] [mission_coordinator]: Base in front of the wall
+[laser_align_node-25] [INFO] [1796903754.395148707] [laser_align_node]: Aligning the base: facing the wall, face at 0.75 m
+[laser_align_node-25] [INFO] [1796903754.406160299] [laser_align_node]: seen 1, points 39, goal (0.96, -0.05), e_p 0.957, e_psi 0.114, at_goal 0
+[wall_detector_node-11] [INFO] [1796903755.479739719] [wall_detector_node]: Wall at [1.4935, -0.2336, 0.0013], yaw -0.125 rad, top 0.405 x 0.123 m at 0.358 m (8 objects, 527 top points)
+[laser_align_node-25] [INFO] [1796903756.012865120] [laser_align_node]: seen 1, points 37, goal (0.93, -0.19), e_p 0.953, e_psi -0.039, at_goal 0
+[wall_detector_node-11] [INFO] [1796903756.247391090] [wall_detector_node]: Wall seen from afar at [1.48, -0.23], yaw -0.04 rad, 1.50 m from the arm base (top at 0.358 m, 2695 points, at least 544, 95% red)
+[wall_detector_node-11] [WARN] [1796903756.436054964] [wall_detector_node]: Object of the size of the wall at [7.68, 1.05], but only 0% of it is red: not a removable wall
+[rviz2-24] [INFO] [1796903757.382602270] [rviz2]: Trying to create a map of size 193 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903757.439608260] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 193 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903757.517379925] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 193 X 235 at 0.050000 m/pix
+[laser_align_node-25] [INFO] [1796903757.521197259] [laser_align_node]: seen 1, points 48, goal (0.72, -0.08), e_p 0.724, e_psi 0.104, at_goal 0
+[wall_detector_node-11] [INFO] [1796903758.565588856] [wall_detector_node]: Wall at [1.1451, 0.0693, 0.0006], yaw 0.149 rad, top 0.399 x 0.100 m at 0.357 m (10 objects, 1173 top points)
+[laser_align_node-25] [INFO] [1796903759.187848917] [laser_align_node]: seen 1, points 62, goal (0.48, -0.03), e_p 0.486, e_psi 0.188, at_goal 0
+[rviz2-24] [INFO] [1796903759.402038689] [rviz2]: Trying to create a map of size 200 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903759.439608483] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 200 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903759.517615150] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 200 X 235 at 0.050000 m/pix
+[wall_detector_node-11] [INFO] [1796903759.917058937] [wall_detector_node]: Wall seen from afar at [0.99, 0.13], yaw 0.19 rad, 1.00 m from the arm base (top at 0.357 m, 4058 points, at least 620, 91% red)
+[wall_detector_node-11] [WARN] [1796903761.242537596] [wall_detector_node]: Object with a top of 0.225 x 0.096 m at 0.449 m: not the wall, or seen only in part
+[rviz2-24] [INFO] [1796903761.382777532] [rviz2]: Trying to create a map of size 203 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903761.439596163] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 203 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903761.517379605] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 203 X 235 at 0.050000 m/pix
+[laser_align_node-25] [INFO] [1796903761.621919018] [laser_align_node]: seen 1, points 94, goal (0.22, -0.02), e_p 0.225, e_psi 0.256, at_goal 0
+[wall_detector_node-11] [WARN] [1796903762.329748267] [wall_detector_node]: Object of the size of the wall at [5.63, -0.08], but only 0% of it is red: not a removable wall
+[laser_align_node-25] [INFO] [1796903764.119259968] [laser_align_node]: seen 1, points 115, goal (0.13, -0.02), e_p 0.133, e_psi 0.185, at_goal 1
+[wall_detector_node-11] [INFO] [1796903764.465483348] [wall_detector_node]: Wall seen from afar at [4.94, -1.10], yaw -0.87 rad, 5.06 m from the arm base (top at 0.359 m, 172 points, at least 38, 73% red)
+[wall_detector_node-11] [WARN] [1796903765.874578649] [wall_detector_node]: Object with a top of 0.248 x 0.015 m at 0.356 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903766.797397993] [laser_align_node]: seen 1, points 119, goal (0.13, -0.03), e_p 0.128, e_psi 0.054, at_goal 1
+[laser_align_node-25] [INFO] [1796903769.290707517] [laser_align_node]: seen 1, points 123, goal (0.11, -0.03), e_p 0.113, e_psi 0.016, at_goal 1
+[wall_detector_node-11] [INFO] [1796903769.365188728] [wall_detector_node]: Wall seen from afar at [4.70, -1.87], yaw -0.96 rad, 5.06 m from the arm base (top at 0.359 m, 210 points, at least 37, 94% red)
+[laser_align_node-25] [INFO] [1796903771.582709322] [laser_align_node]: seen 1, points 145, goal (0.05, -0.02), e_p 0.053, e_psi 0.005, at_goal 1
+[wall_detector_node-11] [INFO] [1796903774.044530163] [wall_detector_node]: Wall seen from afar at [4.58, -1.94], yaw -0.98 rad, 4.98 m from the arm base (top at 0.359 m, 232 points, at least 38, 99% red)
+[laser_align_node-25] [INFO] [1796903774.191691026] [laser_align_node]: seen 1, points 157, goal (0.02, -0.02), e_p 0.029, e_psi 0.001, at_goal 1
+[laser_align_node-25] [INFO] [1796903774.191840976] [laser_align_node]: Base aligned: wall face at 0.768 m, yaw error 0.001 rad, position error 0.029 m (157 points)
+[mission_coordinator.py-26] [INFO] [1796903774.196976327] [mission_coordinator]: Alignment: Base aligned (9.6 s)
+[mission_coordinator.py-26] [INFO] [1796903774.210392942] [mission_coordinator]: Deposit on the right (closest obstacle: left 0.21 m, right 0.58 m)
+[ros2_kdl_node-9] [INFO] [1796903774.212100088] [ros2_kdl_node]: New goal: [0.620000, 0.000000, 0.400000], rotation of 69.8 deg
+[ros2_kdl_node-9] [INFO] [1796903774.216340091] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903774.537232086] [wall_detector_node]: Object of the size of the wall at [4.58, -1.94], but only 31% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903774.743332362] [wall_detector_node]: Object with a top of 4.751 x 0.000 m at 0.542 m: not the wall, or seen only in part
+[wall_detector_node-11] [INFO] [1796903775.248584308] [wall_detector_node]: Wall at [0.5805, -0.0287, -0.0010], yaw -0.000 rad, top 0.398 x 0.073 m at 0.355 m (1 objects, 1231 top points)
+[ros2_kdl_node-9] [INFO] [1796903776.697809884] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.108, max 0.192, final 0.124. Orientation error [mrad]: mean 0.853, max 2.294, final 0.776
+[mission_coordinator.py-26] [INFO] [1796903776.710047706] [mission_coordinator]: Arm to observation: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903776.714994814] [aruco_grasp_node]: Step 'approach'
+[aruco_grasp_node-12] [INFO] [1796903776.716216847] [aruco_grasp_node]: Wall at [0.5686, -0.0287, -0.0011]
+[aruco_grasp_node-12] [INFO] [1796903776.716454046] [aruco_grasp_node]: Goal sent: [0.5686, -0.0287, 0.2989]
+[ros2_kdl_node-9] [INFO] [1796903776.718067170] [ros2_kdl_node]: New goal: [0.568568, -0.028716, 0.298852], rotation of 0.1 deg
+[ros2_kdl_node-9] [INFO] [1796903776.726355181] [ros2_kdl_node]: Motion started (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903779.079965704] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.060, max 0.174, final 0.066. Orientation error [mrad]: mean 0.088, max 0.204, final 0.031
+[aruco_grasp_node-12] [INFO] [1796903779.083121150] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903779.090203586] [mission_coordinator]: Grasp step approach: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903779.091625094] [aruco_grasp_node]: Step 'grasp'
+[aruco_grasp_node-12] [INFO] [1796903779.092683148] [aruco_grasp_node]: Goal sent: [0.5686, -0.0287, -0.0021]
+[ros2_kdl_node-9] [INFO] [1796903779.095102590] [ros2_kdl_node]: New goal: [0.568568, -0.028716, -0.002148], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903779.097898794] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903779.853989230] [wall_detector_node]: Wall seen from afar at [0.57, -0.03], yaw -0.01 rad, 0.57 m from the arm base (top at 0.354 m, 1986 points, at least 620, 67% red)
+[ros2_kdl_node-9] [INFO] [1796903781.479592586] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.104, max 0.305, final 0.189. Orientation error [mrad]: mean 0.119, max 0.231, final 0.192
+[aruco_grasp_node-12] [INFO] [1796903781.480612949] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903781.485856760] [mission_coordinator]: Grasp step grasp: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903781.487459082] [aruco_grasp_node]: Step 'attach'
+[aruco_grasp_node-12] [INFO] [1796903781.487720202] [aruco_grasp_node]: Attach sent (xy 0.0 mm, z 0.2 mm, 0.000 rad)
+[magnet_gripper.py-7] [INFO] [1796903781.566344615] [magnet_gripper]: Attaching wall_1, centre 1.9 mm from the grasp point
+[ros2_kdl_node-9] [INFO] [1796903781.575833701] [ros2_kdl_node]: Object attached: payload of 1.00 kg added to the model
+[aruco_grasp_node-12] [INFO] [1796903781.575897103] [aruco_grasp_node]: Step done: Wall attached
+[mission_coordinator.py-26] [INFO] [1796903781.579323951] [mission_coordinator]: Grasp step attach: Wall attached (0.0 s)
+[aruco_grasp_node-12] [INFO] [1796903781.580265245] [aruco_grasp_node]: Step 'lift'
+[aruco_grasp_node-12] [INFO] [1796903781.581547156] [aruco_grasp_node]: Goal sent: [0.5686, -0.0287, 0.3489]
+[ros2_kdl_node-9] [INFO] [1796903781.581859602] [ros2_kdl_node]: New goal: [0.568568, -0.028716, 0.348852], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903781.585239481] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903783.524709819] [wall_detector_node]: Object with a top of 0.059 x 0.034 m at 0.249 m: not the wall, or seen only in part
+[ros2_kdl_node-9] [INFO] [1796903783.849195868] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.135, max 0.429, final 0.205. Orientation error [mrad]: mean 0.289, max 0.768, final 0.221
+[aruco_grasp_node-12] [INFO] [1796903783.849887424] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903783.853243952] [mission_coordinator]: Grasp step lift: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903783.854038758] [aruco_grasp_node]: Step 'place'
+[aruco_grasp_node-12] [INFO] [1796903783.854447960] [aruco_grasp_node]: Deposit on the right
+[aruco_grasp_node-12] [INFO] [1796903783.854529933] [aruco_grasp_node]: Goal sent: [-0.1000, -0.6500, 0.3489]
+[ros2_kdl_node-9] [INFO] [1796903783.854850789] [ros2_kdl_node]: New goal: [-0.100000, -0.650000, 0.348852], rotation of 90.0 deg
+[ros2_kdl_node-9] [INFO] [1796903783.856902899] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903786.130758667] [wall_detector_node]: Object of the size of the wall at [0.00, -0.30], but only 0% of it is red: not a removable wall
+[ros2_kdl_node-9] [INFO] [1796903786.450002651] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.513, max 1.020, final 0.588. Orientation error [mrad]: mean 0.833, max 2.448, final 2.448
+[aruco_grasp_node-12] [INFO] [1796903786.450738769] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903786.458773260] [mission_coordinator]: Grasp step place: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903786.459921789] [aruco_grasp_node]: Step 'lower'
+[aruco_grasp_node-12] [INFO] [1796903786.460908728] [aruco_grasp_node]: Goal sent: [-0.1000, -0.6500, 0.0069]
+[ros2_kdl_node-9] [INFO] [1796903786.461331506] [ros2_kdl_node]: New goal: [-0.100000, -0.650000, 0.006852], rotation of 0.1 deg
+[ros2_kdl_node-9] [INFO] [1796903786.463172992] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903788.362696500] [wall_detector_node]: Wall seen from afar at [-0.10, -0.60], yaw -1.57 rad, 0.61 m from the arm base (top at 0.355 m, 1068 points, at least 620, 100% red)
+[ros2_kdl_node-9] [INFO] [1796903788.976467288] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.137, max 0.336, final 0.199. Orientation error [mrad]: mean 0.305, max 0.760, final 0.144
+[aruco_grasp_node-12] [INFO] [1796903788.976987393] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903788.983894513] [mission_coordinator]: Grasp step lower: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903788.985496125] [aruco_grasp_node]: Step 'release'
+[aruco_grasp_node-12] [INFO] [1796903788.986475683] [aruco_grasp_node]: Detach sent
+[ros2_kdl_node-9] [INFO] [1796903788.992864740] [ros2_kdl_node]: Object detached: payload removed from the model
+[aruco_grasp_node-12] [INFO] [1796903788.992989277] [aruco_grasp_node]: Goal sent: [-0.1000, -0.6500, 0.2489]
+[ros2_kdl_node-9] [INFO] [1796903788.993283276] [ros2_kdl_node]: New goal: [-0.100000, -0.650000, 0.248852], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903788.996774539] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903791.110129186] [wall_detector_node]: Object with a top of 0.317 x 0.000 m at 0.213 m: not the wall, or seen only in part
+[wall_detector_node-11] [INFO] [1796903791.315542609] [wall_detector_node]: Wall at [-0.0982, -0.6491, -0.0011], yaw -1.567 rad, top 0.369 x 0.098 m at 0.355 m (2 objects, 1596 top points)
+[ros2_kdl_node-9] [INFO] [1796903791.395643989] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.117, max 0.292, final 0.143. Orientation error [mrad]: mean 0.409, max 1.936, final 0.125
+[aruco_grasp_node-12] [INFO] [1796903791.397041547] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903791.403051838] [mission_coordinator]: Grasp step release: Motion completed (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903791.404032346] [ros2_kdl_node]: New goal: [0.620000, 0.000000, 0.400000], rotation of 90.0 deg
+[ros2_kdl_node-9] [INFO] [1796903791.404991914] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903792.172838113] [wall_detector_node]: Object of the size of the wall at [0.01, -0.28], but only 0% of it is red: not a removable wall
+[ros2_kdl_node-9] [INFO] [1796903793.932384965] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.592, max 1.114, final 0.784. Orientation error [mrad]: mean 0.833, max 1.683, final 1.036
+[mission_coordinator.py-26] [INFO] [1796903793.935507584] [mission_coordinator]: Arm to observation: Motion completed (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903793.936467031] [ros2_kdl_node]: New goal: [0.400000, 0.000000, 0.450000], rotation of 70.0 deg
+[ros2_kdl_node-9] [INFO] [1796903793.937121658] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903794.390790160] [wall_detector_node]: Nothing above the floor
+[ros2_kdl_node-9] [INFO] [1796903795.981166761] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.199, max 0.510, final 0.177. Orientation error [mrad]: mean 0.507, max 1.211, final 0.413
+[mission_coordinator.py-26] [INFO] [1796903795.983909812] [mission_coordinator]: Arm to travel: Motion completed (1.0 s)
+[mission_coordinator.py-26] [INFO] [1796903795.985574747] [mission_coordinator]: Wall set down at (2.63, 2.20) in the map frame
+[mission_coordinator.py-26] [INFO] [1796903795.987042085] [mission_coordinator]: Wall 1 removed (44.9 s)
+[controller_server-15] [INFO] [1796903795.988034570] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-17] [INFO] [1796903795.993719930] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[mission_coordinator.py-26] [INFO] [1796903795.998187198] [mission_coordinator]: Navigating to goal: 10.3 0.0...
+[bt_navigator-19] [INFO] [1796903795.999435566] [bt_navigator]: Begin navigating from current location (1.96, 2.23) to (10.30, 0.00)
+[wall_detector_node-11] [INFO] [1796903796.118542646] [wall_detector_node]: Wall seen from afar at [4.58, -1.94], yaw -0.96 rad, 4.98 m from the arm base (top at 0.363 m, 233 points, at least 39, 99% red)
+[controller_server-15] [INFO] [1796903796.150393684] [controller_server]: Received a goal, begin computing control effort.
+[mission_coordinator.py-26] [INFO] [1796903796.206423407] [mission_coordinator]: Wall seen by the camera at (5.10, 6.38), yaw 0.34 rad, in the map frame
+[mission_coordinator.py-26] [INFO] [1796903796.210534617] [mission_coordinator]: Canceling current task.
+[bt_navigator-19] [ERROR] [1796903796.240362827] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-19] [INFO] [1796903796.240526118] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-19] [INFO] [1796903796.240749065] [bt_navigator]: Goal canceled
+[mission_coordinator.py-26] [INFO] [1796903796.243589787] [mission_coordinator]: Wall in the scan at (5.09, 6.35), confirmed by the camera: goal canceled
+[mission_coordinator.py-26] [WARN] [1796903796.245835102] [mission_coordinator]: Path to the goal blocked: goal canceled
+[mission_coordinator.py-26] [INFO] [1796903796.247962297] [mission_coordinator]: Obstacle 2 at (5.09, 6.35) in the map frame, 5.18 m from the base (45.0 s)
+[mission_coordinator.py-26] [INFO] [1796903796.250502765] [mission_coordinator]: Waypoint 1.50 m in front of the wall, 1.47 m from the closest obstacle
+[controller_server-15] [INFO] [1796903796.250616764] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-15] [INFO] [1796903796.250708555] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[mission_coordinator.py-26] [INFO] [1796903796.253318810] [mission_coordinator]: Navigating to goal: 3.673697928548888 5.852095001150504...
+[bt_navigator-19] [INFO] [1796903796.254918565] [bt_navigator]: Begin navigating from current location (1.96, 2.23) to (3.67, 5.85)
+[controller_server-15] [INFO] [1796903796.276775643] [controller_server]: Received a goal, begin computing control effort.
+[wall_detector_node-11] [WARN] [1796903796.750042501] [wall_detector_node]: Object of the size of the wall at [6.24, 3.28], but only 0% of it is red: not a removable wall
+[controller_server-15] [INFO] [1796903797.376968831] [controller_server]: Passing new path to controller.
+[rviz2-24] [INFO] [1796903797.418487006] [rviz2]: Trying to create a map of size 214 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903797.440103925] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 214 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903797.517548220] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 214 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903798.376995149] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903799.169736285] [wall_detector_node]: Object with a top of 0.796 x 0.417 m at 0.445 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903799.376969358] [controller_server]: Passing new path to controller.
+[rviz2-24] [INFO] [1796903799.399851290] [rviz2]: Trying to create a map of size 228 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903799.439644076] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 228 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903799.517516440] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 228 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903800.477108680] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [INFO] [1796903800.988890563] [wall_detector_node]: Wall seen from afar at [3.24, -1.52], yaw -0.87 rad, 3.58 m from the arm base (top at 0.361 m, 530 points, at least 77, 67% red)
+[rviz2-24] [INFO] [1796903801.417161628] [rviz2]: Trying to create a map of size 261 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903801.439607278] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 261 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903801.477021611] [controller_server]: Passing new path to controller.
+[planner_server-17] [INFO] [1796903801.519219845] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 261 X 235 at 0.050000 m/pix
+[wall_detector_node-11] [INFO] [1796903801.771118300] [wall_detector_node]: Wall at [3.1043, -1.1924, -0.0008], yaw -0.731 rad, top 0.406 x 0.101 m at 0.355 m (7 objects, 80 top points)
+[wall_detector_node-11] [WARN] [1796903802.066934562] [wall_detector_node]: Object of the size of the wall at [4.35, 2.52], but only 0% of it is red: not a removable wall
+[controller_server-15] [INFO] [1796903802.477023198] [controller_server]: Passing new path to controller.
+[rviz2-24] [INFO] [1796903803.407914135] [rviz2]: Trying to create a map of size 273 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903803.439743885] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 273 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903803.517895393] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 273 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903803.577024748] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903804.576987329] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903804.768235692] [wall_detector_node]: Object with a top of 0.552 x 0.252 m at 0.383 m: not the wall, or seen only in part
+[rviz2-24] [INFO] [1796903805.433116706] [rviz2]: Trying to create a map of size 278 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903805.440091203] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 278 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903805.517594137] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 278 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903805.577507955] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903806.577405678] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [INFO] [1796903807.058436108] [wall_detector_node]: Wall seen from afar at [1.67, -0.78], yaw -0.76 rad, 1.84 m from the arm base (top at 0.353 m, 767 points, at least 332, 100% red)
+[controller_server-15] [INFO] [1796903807.676966882] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903808.676974370] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903809.677177978] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903810.077669288] [controller_server]: Reached the goal!
+[bt_navigator-19] [INFO] [1796903810.115356511] [bt_navigator]: Goal succeeded
+[mission_coordinator.py-26] [INFO] [1796903810.122752002] [mission_coordinator]: Base in front of the wall
+[laser_align_node-25] [INFO] [1796903810.130160517] [laser_align_node]: Aligning the base: facing the wall, face at 0.75 m
+[laser_align_node-25] [INFO] [1796903810.374177085] [laser_align_node]: seen 1, points 39, goal (0.93, 0.10), e_p 0.938, e_psi -0.159, at_goal 0
+[wall_detector_node-11] [INFO] [1796903810.430153410] [wall_detector_node]: Wall at [1.4354, -0.3649, -0.0009], yaw -0.361 rad, top 0.399 x 0.101 m at 0.355 m (15 objects, 801 top points)
+[wall_detector_node-11] [WARN] [1796903810.761860195] [wall_detector_node]: Object with a top of 0.190 x 0.083 m at 0.305 m: not the wall, or seen only in part
+[wall_detector_node-11] [INFO] [1796903813.303237721] [wall_detector_node]: Wall seen from afar at [1.47, 0.03], yaw -0.12 rad, 1.47 m from the arm base (top at 0.357 m, 2747 points, at least 578, 95% red)
+[laser_align_node-25] [INFO] [1796903813.698800597] [laser_align_node]: seen 1, points 39, goal (0.91, 0.13), e_p 0.924, e_psi -0.123, at_goal 0
+[wall_detector_node-11] [INFO] [1796903817.750673110] [wall_detector_node]: Wall at [1.2439, -0.1041, 0.0008], yaw -0.207 rad, top 0.399 x 0.101 m at 0.357 m (15 objects, 999 top points)
+[laser_align_node-25] [INFO] [1796903817.788165758] [laser_align_node]: seen 1, points 52, goal (0.66, 0.05), e_p 0.663, e_psi -0.227, at_goal 0
+[wall_detector_node-11] [WARN] [1796903818.119789867] [wall_detector_node]: Object with a top of 0.810 x 0.428 m at 0.525 m: not the wall, or seen only in part
+[wall_detector_node-11] [INFO] [1796903820.366682102] [wall_detector_node]: Wall seen from afar at [1.01, -0.19], yaw -0.26 rad, 1.03 m from the arm base (top at 0.357 m, 4031 points, at least 620, 91% red)
+[laser_align_node-25] [INFO] [1796903820.719905311] [laser_align_node]: seen 1, points 71, goal (0.39, 0.02), e_p 0.391, e_psi -0.288, at_goal 0
+[laser_align_node-25] [INFO] [1796903822.663647931] [laser_align_node]: seen 1, points 96, goal (0.18, 0.02), e_p 0.178, e_psi -0.348, at_goal 0
+[wall_detector_node-11] [WARN] [1796903822.763235243] [wall_detector_node]: Object with a top of 0.332 x 0.134 m at 0.492 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903825.020097740] [laser_align_node]: seen 1, points 119, goal (0.12, 0.03), e_p 0.119, e_psi -0.195, at_goal 1
+[wall_detector_node-11] [WARN] [1796903825.148143206] [wall_detector_node]: Object of the size of the wall at [2.52, 1.46], but only 0% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903827.053522393] [wall_detector_node]: Object with a top of 1.163 x 0.014 m at 0.729 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903827.109812539] [laser_align_node]: seen 1, points 127, goal (0.10, 0.03), e_p 0.105, e_psi -0.056, at_goal 1
+[laser_align_node-25] [INFO] [1796903828.976307672] [laser_align_node]: seen 1, points 127, goal (0.10, 0.03), e_p 0.101, e_psi -0.018, at_goal 1
+[wall_detector_node-11] [WARN] [1796903829.090958190] [wall_detector_node]: Object of the size of the wall at [4.80, 1.75], but only 0% of it is red: not a removable wall
+[laser_align_node-25] [INFO] [1796903830.834769682] [laser_align_node]: seen 1, points 146, goal (0.04, 0.03), e_p 0.051, e_psi -0.006, at_goal 1
+[wall_detector_node-11] [WARN] [1796903830.940455680] [wall_detector_node]: Object with a top of 0.373 x 0.234 m at 0.457 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903832.549830148] [laser_align_node]: Base aligned: wall face at 0.769 m, yaw error -0.002 rad, position error 0.033 m (156 points)
+[mission_coordinator.py-26] [INFO] [1796903832.554001784] [mission_coordinator]: Alignment: Base aligned (9.3 s)
+[mission_coordinator.py-26] [INFO] [1796903832.560694864] [mission_coordinator]: Deposit on the right (closest obstacle: left 0.19 m, right 0.62 m)
+[ros2_kdl_node-9] [INFO] [1796903832.561903549] [ros2_kdl_node]: New goal: [0.620000, 0.000000, 0.400000], rotation of 69.8 deg
+[ros2_kdl_node-9] [INFO] [1796903832.564766109] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903832.830169947] [wall_detector_node]: Object of the size of the wall at [4.75, 1.81], but only 0% of it is red: not a removable wall
+[wall_detector_node-11] [INFO] [1796903833.292295163] [wall_detector_node]: Wall at [0.5807, 0.0374, -0.0010], yaw 0.000 rad, top 0.398 x 0.074 m at 0.355 m (2 objects, 1328 top points)
+[ros2_kdl_node-9] [INFO] [1796903834.417529092] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.102, max 0.196, final 0.125. Orientation error [mrad]: mean 0.837, max 2.217, final 0.773
+[mission_coordinator.py-26] [INFO] [1796903834.421414450] [mission_coordinator]: Arm to observation: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903834.422180108] [aruco_grasp_node]: Step 'approach'
+[aruco_grasp_node-12] [INFO] [1796903834.422596429] [aruco_grasp_node]: Wall at [0.5693, 0.0374, -0.0011]
+[aruco_grasp_node-12] [INFO] [1796903834.422710067] [aruco_grasp_node]: Goal sent: [0.5693, 0.0374, 0.2989]
+[ros2_kdl_node-9] [INFO] [1796903834.422955760] [ros2_kdl_node]: New goal: [0.569319, 0.037410, 0.298853], rotation of 0.5 deg
+[ros2_kdl_node-9] [INFO] [1796903834.425624647] [ros2_kdl_node]: Motion started (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903836.161881983] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.062, max 0.178, final 0.068. Orientation error [mrad]: mean 0.089, max 0.226, final 0.032
+[aruco_grasp_node-12] [INFO] [1796903836.162289595] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903836.166354363] [mission_coordinator]: Grasp step approach: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903836.166956165] [aruco_grasp_node]: Step 'grasp'
+[aruco_grasp_node-12] [INFO] [1796903836.167393372] [aruco_grasp_node]: Goal sent: [0.5693, 0.0374, -0.0021]
+[ros2_kdl_node-9] [INFO] [1796903836.168036304] [ros2_kdl_node]: New goal: [0.569319, 0.037410, -0.002147], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903836.168228652] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903836.527881450] [wall_detector_node]: Wall seen from afar at [0.57, 0.04], yaw -0.01 rad, 0.57 m from the arm base (top at 0.354 m, 2090 points, at least 620, 68% red)
+[ros2_kdl_node-9] [INFO] [1796903838.080675540] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.104, max 0.305, final 0.189. Orientation error [mrad]: mean 0.118, max 0.230, final 0.193
+[aruco_grasp_node-12] [INFO] [1796903838.082378794] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903838.086891236] [mission_coordinator]: Grasp step grasp: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903838.087882398] [aruco_grasp_node]: Step 'attach'
+[aruco_grasp_node-12] [INFO] [1796903838.088039717] [aruco_grasp_node]: Attach sent (xy 0.0 mm, z 0.5 mm, 0.000 rad)
+[magnet_gripper.py-7] [INFO] [1796903838.090911258] [magnet_gripper]: Attaching wall_2, centre 0.8 mm from the grasp point
+[ros2_kdl_node-9] [INFO] [1796903838.095614024] [ros2_kdl_node]: Object attached: payload of 1.00 kg added to the model
+[aruco_grasp_node-12] [INFO] [1796903838.095733666] [aruco_grasp_node]: Step done: Wall attached
+[mission_coordinator.py-26] [INFO] [1796903838.098523017] [mission_coordinator]: Grasp step attach: Wall attached (0.0 s)
+[aruco_grasp_node-12] [INFO] [1796903838.099085424] [aruco_grasp_node]: Step 'lift'
+[aruco_grasp_node-12] [INFO] [1796903838.099423557] [aruco_grasp_node]: Goal sent: [0.5693, 0.0374, 0.3489]
+[ros2_kdl_node-9] [INFO] [1796903838.099631467] [ros2_kdl_node]: New goal: [0.569319, 0.037410, 0.348853], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903838.100408030] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903839.619455364] [wall_detector_node]: Object with a top of 0.057 x 0.044 m at 0.249 m: not the wall, or seen only in part
+[ros2_kdl_node-9] [INFO] [1796903839.809977712] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.141, max 0.454, final 0.205. Orientation error [mrad]: mean 0.202, max 0.478, final 0.197
+[aruco_grasp_node-12] [INFO] [1796903839.810671186] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903839.816543702] [mission_coordinator]: Grasp step lift: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903839.817214404] [aruco_grasp_node]: Step 'place'
+[aruco_grasp_node-12] [INFO] [1796903839.817622034] [aruco_grasp_node]: Deposit on the right
+[aruco_grasp_node-12] [INFO] [1796903839.817735386] [aruco_grasp_node]: Goal sent: [-0.1000, -0.6500, 0.3489]
+[ros2_kdl_node-9] [INFO] [1796903839.817956048] [ros2_kdl_node]: New goal: [-0.100000, -0.650000, 0.348853], rotation of 89.5 deg
+[ros2_kdl_node-9] [INFO] [1796903839.824366891] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903841.525246661] [wall_detector_node]: Object of the size of the wall at [0.01, -0.31], but only 0% of it is red: not a removable wall
+[ros2_kdl_node-9] [INFO] [1796903841.637384043] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.557, max 1.196, final 0.468. Orientation error [mrad]: mean 1.920, max 7.070, final 2.034
+[aruco_grasp_node-12] [INFO] [1796903841.638467224] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903841.644557886] [mission_coordinator]: Grasp step place: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903841.645312965] [aruco_grasp_node]: Step 'lower'
+[aruco_grasp_node-12] [INFO] [1796903841.646253761] [aruco_grasp_node]: Goal sent: [-0.1000, -0.6500, 0.0069]
+[ros2_kdl_node-9] [INFO] [1796903841.648160076] [ros2_kdl_node]: New goal: [-0.100000, -0.650000, 0.006853], rotation of 0.1 deg
+[ros2_kdl_node-9] [INFO] [1796903841.651283076] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903842.926897474] [wall_detector_node]: Wall seen from afar at [-0.10, -0.60], yaw -1.56 rad, 0.61 m from the arm base (top at 0.383 m, 1258 points, at least 620, 100% red)
+[ros2_kdl_node-9] [INFO] [1796903843.457245449] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.143, max 0.354, final 0.200. Orientation error [mrad]: mean 0.181, max 0.381, final 0.109
+[aruco_grasp_node-12] [INFO] [1796903843.458310761] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903843.464547279] [mission_coordinator]: Grasp step lower: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903843.466545821] [aruco_grasp_node]: Step 'release'
+[aruco_grasp_node-12] [INFO] [1796903843.466916035] [aruco_grasp_node]: Detach sent
+[aruco_grasp_node-12] [INFO] [1796903843.470964192] [aruco_grasp_node]: Goal sent: [-0.1000, -0.6500, 0.2489]
+[ros2_kdl_node-9] [INFO] [1796903843.472072119] [ros2_kdl_node]: Object detached: payload removed from the model
+[ros2_kdl_node-9] [INFO] [1796903843.472396087] [ros2_kdl_node]: New goal: [-0.100000, -0.650000, 0.248853], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903843.473338673] [ros2_kdl_node]: Motion started (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903845.223704887] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.115, max 0.286, final 0.143. Orientation error [mrad]: mean 0.358, max 1.867, final 0.125
+[aruco_grasp_node-12] [INFO] [1796903845.224347490] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903845.229239266] [mission_coordinator]: Grasp step release: Motion completed (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903845.230065055] [ros2_kdl_node]: New goal: [0.620000, 0.000000, 0.400000], rotation of 90.0 deg
+[ros2_kdl_node-9] [INFO] [1796903845.231889065] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903845.244606753] [wall_detector_node]: Wall at [-0.0990, -0.6494, -0.0012], yaw -1.551 rad, top 0.382 x 0.103 m at 0.355 m (1 objects, 1624 top points)
+[wall_detector_node-11] [WARN] [1796903845.965320152] [wall_detector_node]: Object with a top of 0.349 x 0.193 m at 0.313 m: not the wall, or seen only in part
+[ros2_kdl_node-9] [INFO] [1796903847.157973606] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.590, max 1.112, final 0.784. Orientation error [mrad]: mean 0.822, max 1.683, final 1.034
+[mission_coordinator.py-26] [INFO] [1796903847.160868056] [mission_coordinator]: Arm to observation: Motion completed (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903847.161822894] [ros2_kdl_node]: New goal: [0.400000, 0.000000, 0.450000], rotation of 69.9 deg
+[ros2_kdl_node-9] [INFO] [1796903847.162506882] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903847.509345839] [wall_detector_node]: Nothing above the floor
+[wall_detector_node-11] [WARN] [1796903848.487221766] [wall_detector_node]: Object of the size of the wall at [1.76, 0.81], but only 0% of it is red: not a removable wall
+[ros2_kdl_node-9] [INFO] [1796903849.026256172] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.199, max 0.511, final 0.177. Orientation error [mrad]: mean 0.507, max 1.211, final 0.413
+[mission_coordinator.py-26] [INFO] [1796903849.030201984] [mission_coordinator]: Arm to travel: Motion completed (1.0 s)
+[mission_coordinator.py-26] [INFO] [1796903849.031710606] [mission_coordinator]: Wall set down at (4.65, 5.56) in the map frame
+[mission_coordinator.py-26] [INFO] [1796903849.032867639] [mission_coordinator]: Wall 2 removed (68.5 s)
+[controller_server-15] [INFO] [1796903849.033615345] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-17] [INFO] [1796903849.036305316] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[mission_coordinator.py-26] [INFO] [1796903849.040264144] [mission_coordinator]: Navigating to goal: 10.3 0.0...
+[bt_navigator-19] [INFO] [1796903849.041558438] [bt_navigator]: Begin navigating from current location (4.34, 6.15) to (10.30, 0.00)
+[controller_server-15] [INFO] [1796903849.142328369] [controller_server]: Received a goal, begin computing control effort.
+[wall_detector_node-11] [WARN] [1796903849.917544187] [wall_detector_node]: Object with a top of 0.295 x 0.115 m at 0.456 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903850.242546486] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [INFO] [1796903850.985298088] [wall_detector_node]: Wall seen from afar at [5.45, -2.79], yaw -1.11 rad, 6.12 m from the arm base (top at 0.360 m, 144 points, at least 25, 100% red)
+[mission_coordinator.py-26] [INFO] [1796903851.060064410] [mission_coordinator]: Wall seen by the camera at (10.30, 3.00), yaw -1.19 rad, in the map frame
+[mission_coordinator.py-26] [INFO] [1796903851.062375565] [mission_coordinator]: Canceling current task.
+[bt_navigator-19] [ERROR] [1796903851.092389459] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-19] [INFO] [1796903851.092533267] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-19] [INFO] [1796903851.092730894] [bt_navigator]: Goal canceled
+[mission_coordinator.py-26] [INFO] [1796903851.095628098] [mission_coordinator]: Wall in the scan at (10.26, 2.99), confirmed by the camera: goal canceled
+[mission_coordinator.py-26] [WARN] [1796903851.096993248] [mission_coordinator]: Path to the goal blocked: goal canceled
+[mission_coordinator.py-26] [INFO] [1796903851.098194815] [mission_coordinator]: Obstacle 3 at (10.26, 2.99) in the map frame, 6.23 m from the base (69.7 s)
+[mission_coordinator.py-26] [INFO] [1796903851.099978162] [mission_coordinator]: Waypoint 1.50 m in front of the wall, 1.29 m from the closest obstacle
+[mission_coordinator.py-26] [INFO] [1796903851.101695713] [mission_coordinator]: Navigating to goal: 9.612993092189969 4.343422769802899...
+[bt_navigator-19] [INFO] [1796903851.102582303] [bt_navigator]: Begin navigating from current location (4.97, 6.20) to (9.61, 4.34)
+[controller_server-15] [INFO] [1796903851.142553270] [controller_server]: Passing new path to controller.
+[rviz2-24] [INFO] [1796903851.407345332] [rviz2]: Trying to create a map of size 279 x 235 using 1 swatches
+[controller_server-15] [INFO] [1796903851.439841448] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 279 X 235 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903851.517482749] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 279 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903852.242563748] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903852.879405202] [wall_detector_node]: Object of the size of the wall at [6.20, 3.86], but only 0% of it is red: not a removable wall
+[controller_server-15] [INFO] [1796903853.242547474] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903854.242546350] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [INFO] [1796903854.774972990] [wall_detector_node]: Wall seen from afar at [4.69, -0.28], yaw -0.52 rad, 4.70 m from the arm base (top at 0.359 m, 209 points, at least 44, 100% red)
+[controller_server-15] [INFO] [1796903855.342552517] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903856.342564254] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903856.989650368] [wall_detector_node]: Object of the size of the wall at [4.18, -0.35], but only 18% of it is red: not a removable wall
+[controller_server-15] [INFO] [1796903857.342553569] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903858.343838593] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [INFO] [1796903858.445937683] [wall_detector_node]: Wall at [3.4943, -0.8644, 0.0048], yaw -0.702 rad, top 0.395 x 0.098 m at 0.361 m (6 objects, 67 top points)
+[wall_detector_node-11] [INFO] [1796903859.013214767] [wall_detector_node]: Wall seen from afar at [3.15, -0.91], yaw -0.66 rad, 3.28 m from the arm base (top at 0.361 m, 499 points, at least 95, 87% red)
+[controller_server-15] [INFO] [1796903859.442560311] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903860.442564296] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903861.439753036] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 279 X 235 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903861.442547211] [controller_server]: Passing new path to controller.
+[planner_server-17] [INFO] [1796903861.517501187] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 279 X 235 at 0.050000 m/pix
+[wall_detector_node-11] [WARN] [1796903861.817150041] [wall_detector_node]: Object with a top of 1.522 x 0.095 m at 0.941 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903862.542584650] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [INFO] [1796903863.015955863] [wall_detector_node]: Wall seen from afar at [1.53, -0.67], yaw -0.73 rad, 1.67 m from the arm base (top at 0.351 m, 862 points, at least 413, 100% red)
+[controller_server-15] [INFO] [1796903863.542574683] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903864.443465597] [controller_server]: Reached the goal!
+[bt_navigator-19] [INFO] [1796903864.482909489] [bt_navigator]: Goal succeeded
+[mission_coordinator.py-26] [INFO] [1796903864.487450313] [mission_coordinator]: Base in front of the wall
+[laser_align_node-25] [INFO] [1796903864.488740023] [laser_align_node]: Aligning the base: facing the wall, face at 0.75 m
+[laser_align_node-25] [INFO] [1796903864.584344268] [laser_align_node]: seen 1, points 40, goal (0.90, 0.13), e_p 0.913, e_psi -0.178, at_goal 0
+[wall_detector_node-11] [INFO] [1796903864.936316166] [wall_detector_node]: Wall at [1.4341, -0.0511, -0.0002], yaw -0.084 rad, top 0.407 x 0.132 m at 0.356 m (7 objects, 523 top points)
+[wall_detector_node-11] [WARN] [1796903865.217338669] [wall_detector_node]: Object of the size of the wall at [5.57, -2.61], but only 3% of it is red: not a removable wall
+[laser_align_node-25] [INFO] [1796903866.386161739] [laser_align_node]: seen 1, points 40, goal (0.88, 0.19), e_p 0.897, e_psi -0.088, at_goal 0
+[wall_detector_node-11] [INFO] [1796903866.945599621] [wall_detector_node]: Wall seen from afar at [1.41, 0.11], yaw -0.11 rad, 1.42 m from the arm base (top at 0.357 m, 2945 points, at least 620, 94% red)
+[laser_align_node-25] [INFO] [1796903868.226785198] [laser_align_node]: seen 1, points 49, goal (0.69, 0.09), e_p 0.699, e_psi -0.236, at_goal 0
+[wall_detector_node-11] [INFO] [1796903868.641957367] [wall_detector_node]: Wall at [1.2236, -0.0937, 0.0007], yaw -0.232 rad, top 0.400 x 0.101 m at 0.357 m (7 objects, 1087 top points)
+[wall_detector_node-11] [WARN] [1796903868.911426109] [wall_detector_node]: Object with a top of 0.694 x 0.099 m at 0.744 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903870.071809805] [laser_align_node]: seen 1, points 65, goal (0.46, 0.04), e_p 0.461, e_psi -0.328, at_goal 0
+[wall_detector_node-11] [INFO] [1796903870.724044349] [wall_detector_node]: Wall seen from afar at [0.94, -0.23], yaw -0.32 rad, 0.97 m from the arm base (top at 0.356 m, 4179 points, at least 620, 90% red)
+[rviz2-24] [INFO] [1796903871.408444464] [rviz2]: Trying to create a map of size 279 x 236 using 1 swatches
+[controller_server-15] [INFO] [1796903871.439677627] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 279 X 236 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903871.517452988] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 279 X 236 at 0.050000 m/pix
+[laser_align_node-25] [INFO] [1796903871.874343171] [laser_align_node]: seen 1, points 89, goal (0.22, 0.02), e_p 0.224, e_psi -0.409, at_goal 0
+[wall_detector_node-11] [WARN] [1796903872.725998141] [wall_detector_node]: Object with a top of 1.352 x 0.169 m at 0.937 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903874.037639430] [laser_align_node]: seen 1, points 104, goal (0.13, 0.03), e_p 0.138, e_psi -0.368, at_goal 1
+[laser_align_node-25] [INFO] [1796903876.059317182] [laser_align_node]: seen 1, points 118, goal (0.13, 0.04), e_p 0.136, e_psi -0.132, at_goal 1
+[wall_detector_node-11] [WARN] [1796903876.187855069] [wall_detector_node]: Object of the size of the wall at [4.74, -2.89], but only 5% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903877.134281499] [wall_detector_node]: Object with a top of 0.247 x 0.014 m at 0.356 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903878.550114655] [laser_align_node]: seen 1, points 119, goal (0.12, 0.04), e_p 0.130, e_psi -0.041, at_goal 1
+[laser_align_node-25] [INFO] [1796903880.628143189] [laser_align_node]: seen 1, points 127, goal (0.10, 0.04), e_p 0.105, e_psi -0.015, at_goal 1
+[wall_detector_node-11] [WARN] [1796903880.748789159] [wall_detector_node]: Object of the size of the wall at [4.78, -2.79], but only 1% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903883.036597941] [wall_detector_node]: Object with a top of 0.820 x 0.196 m at 0.410 m: not the wall, or seen only in part
+[laser_align_node-25] [INFO] [1796903883.159352428] [laser_align_node]: seen 1, points 146, goal (0.04, 0.04), e_p 0.057, e_psi -0.005, at_goal 1
+[laser_align_node-25] [INFO] [1796903885.416648080] [laser_align_node]: Base aligned: wall face at 0.769 m, yaw error -0.002 rad, position error 0.042 m (154 points)
+[mission_coordinator.py-26] [INFO] [1796903885.419152476] [mission_coordinator]: Alignment: Base aligned (10.1 s)
+[mission_coordinator.py-26] [INFO] [1796903885.425440676] [mission_coordinator]: Deposit on the left (closest obstacle: left 0.50 m, right 0.08 m)
+[ros2_kdl_node-9] [INFO] [1796903885.426502448] [ros2_kdl_node]: New goal: [0.620000, 0.000000, 0.400000], rotation of 69.8 deg
+[ros2_kdl_node-9] [INFO] [1796903885.430524945] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903885.746715600] [wall_detector_node]: Object of the size of the wall at [4.74, -2.73], but only 0% of it is red: not a removable wall
+[wall_detector_node-11] [INFO] [1796903886.243516833] [wall_detector_node]: Wall at [0.5807, 0.0514, -0.0010], yaw 0.000 rad, top 0.398 x 0.074 m at 0.355 m (1 objects, 1295 top points)
+[ros2_kdl_node-9] [INFO] [1796903887.358257794] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.103, max 0.198, final 0.124. Orientation error [mrad]: mean 0.844, max 2.244, final 0.779
+[mission_coordinator.py-26] [INFO] [1796903887.361387846] [mission_coordinator]: Arm to observation: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903887.362201306] [aruco_grasp_node]: Step 'approach'
+[aruco_grasp_node-12] [INFO] [1796903887.362813702] [aruco_grasp_node]: Wall at [0.5694, 0.0513, -0.0011]
+[aruco_grasp_node-12] [INFO] [1796903887.362936288] [aruco_grasp_node]: Goal sent: [0.5694, 0.0513, 0.2989]
+[ros2_kdl_node-9] [INFO] [1796903887.363260670] [ros2_kdl_node]: New goal: [0.569363, 0.051281, 0.298853], rotation of 0.4 deg
+[ros2_kdl_node-9] [INFO] [1796903887.367145024] [ros2_kdl_node]: Motion started (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903889.361709192] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.063, max 0.183, final 0.071. Orientation error [mrad]: mean 0.089, max 0.220, final 0.031
+[aruco_grasp_node-12] [INFO] [1796903889.362345930] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903889.370007579] [mission_coordinator]: Grasp step approach: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903889.370926515] [aruco_grasp_node]: Step 'grasp'
+[aruco_grasp_node-12] [INFO] [1796903889.371457123] [aruco_grasp_node]: Goal sent: [0.5694, 0.0513, -0.0021]
+[ros2_kdl_node-9] [INFO] [1796903889.372244495] [ros2_kdl_node]: New goal: [0.569363, 0.051281, -0.002147], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903889.375712218] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903889.991360172] [wall_detector_node]: Wall seen from afar at [0.57, 0.05], yaw -0.01 rad, 0.57 m from the arm base (top at 0.354 m, 1951 points, at least 620, 69% red)
+[wall_detector_node-11] [WARN] [1796903890.009958036] [wall_detector_node]: Object with a top of 0.228 x 0.000 m at 0.225 m: not the wall, or seen only in part
+[ros2_kdl_node-9] [INFO] [1796903891.303735458] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.104, max 0.305, final 0.189. Orientation error [mrad]: mean 0.119, max 0.234, final 0.192
+[aruco_grasp_node-12] [INFO] [1796903891.304294403] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903891.311291036] [mission_coordinator]: Grasp step grasp: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903891.312119649] [aruco_grasp_node]: Step 'attach'
+[aruco_grasp_node-12] [INFO] [1796903891.312227114] [aruco_grasp_node]: Attach sent (xy 0.0 mm, z 0.5 mm, 0.000 rad)
+[magnet_gripper.py-7] [INFO] [1796903891.314878075] [magnet_gripper]: Attaching wall_3, centre 1.8 mm from the grasp point
+[ros2_kdl_node-9] [INFO] [1796903891.319683410] [ros2_kdl_node]: Object attached: payload of 1.00 kg added to the model
+[aruco_grasp_node-12] [INFO] [1796903891.319895155] [aruco_grasp_node]: Step done: Wall attached
+[mission_coordinator.py-26] [INFO] [1796903891.323908572] [mission_coordinator]: Grasp step attach: Wall attached (0.0 s)
+[aruco_grasp_node-12] [INFO] [1796903891.324791575] [aruco_grasp_node]: Step 'lift'
+[aruco_grasp_node-12] [INFO] [1796903891.325514224] [aruco_grasp_node]: Goal sent: [0.5694, 0.0513, 0.3489]
+[ros2_kdl_node-9] [INFO] [1796903891.325876001] [ros2_kdl_node]: New goal: [0.569363, 0.051281, 0.348853], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903891.328295417] [ros2_kdl_node]: Motion started (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903893.738532847] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.140, max 0.451, final 0.205. Orientation error [mrad]: mean 0.277, max 0.732, final 0.213
+[aruco_grasp_node-12] [INFO] [1796903893.739696356] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903893.748337424] [mission_coordinator]: Grasp step lift: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903893.749384953] [aruco_grasp_node]: Step 'place'
+[aruco_grasp_node-12] [INFO] [1796903893.749904099] [aruco_grasp_node]: Deposit on the left
+[aruco_grasp_node-12] [INFO] [1796903893.750018148] [aruco_grasp_node]: Goal sent: [-0.1000, 0.6500, 0.3489]
+[ros2_kdl_node-9] [INFO] [1796903893.750376629] [ros2_kdl_node]: New goal: [-0.100000, 0.650000, 0.348853], rotation of 90.4 deg
+[ros2_kdl_node-9] [INFO] [1796903893.754120929] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903894.570492683] [wall_detector_node]: Object of the size of the wall at [0.13, 0.13], but only 0% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903894.579397832] [wall_detector_node]: Object with a top of 0.344 x 0.085 m at 0.263 m: not the wall, or seen only in part
+[ros2_kdl_node-9] [INFO] [1796903896.132139133] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.494, max 0.990, final 0.650. Orientation error [mrad]: mean 0.855, max 2.688, final 0.276
+[aruco_grasp_node-12] [INFO] [1796903896.132691642] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903896.139578354] [mission_coordinator]: Grasp step place: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903896.140201247] [aruco_grasp_node]: Step 'lower'
+[aruco_grasp_node-12] [INFO] [1796903896.141142788] [aruco_grasp_node]: Goal sent: [-0.1000, 0.6500, 0.0069]
+[ros2_kdl_node-9] [INFO] [1796903896.141354038] [ros2_kdl_node]: New goal: [-0.100000, 0.650000, 0.006853], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903896.143906063] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903897.415407320] [wall_detector_node]: Wall seen from afar at [-0.10, 0.60], yaw -1.57 rad, 0.61 m from the arm base (top at 0.383 m, 1253 points, at least 620, 100% red)
+[ros2_kdl_node-9] [INFO] [1796903898.062552011] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.142, max 0.340, final 0.199. Orientation error [mrad]: mean 0.369, max 1.002, final 0.147
+[aruco_grasp_node-12] [INFO] [1796903898.063277111] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903898.072644554] [mission_coordinator]: Grasp step lower: Motion completed (1.0 s)
+[aruco_grasp_node-12] [INFO] [1796903898.075164244] [aruco_grasp_node]: Step 'release'
+[aruco_grasp_node-12] [INFO] [1796903898.075729752] [aruco_grasp_node]: Detach sent
+[ros2_kdl_node-9] [INFO] [1796903898.082085728] [ros2_kdl_node]: Object detached: payload removed from the model
+[aruco_grasp_node-12] [INFO] [1796903898.082133496] [aruco_grasp_node]: Goal sent: [-0.1000, 0.6500, 0.2489]
+[ros2_kdl_node-9] [INFO] [1796903898.082390166] [ros2_kdl_node]: New goal: [-0.100000, 0.650000, 0.248853], rotation of 0.0 deg
+[ros2_kdl_node-9] [INFO] [1796903898.085323617] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903899.870042563] [wall_detector_node]: Object with a top of 0.269 x 0.000 m at 0.229 m: not the wall, or seen only in part
+[ros2_kdl_node-9] [INFO] [1796903900.015107520] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.116, max 0.287, final 0.143. Orientation error [mrad]: mean 0.405, max 1.888, final 0.125
+[aruco_grasp_node-12] [INFO] [1796903900.015714933] [aruco_grasp_node]: Step done: Motion completed
+[mission_coordinator.py-26] [INFO] [1796903900.023123369] [mission_coordinator]: Grasp step release: Motion completed (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903900.024168897] [ros2_kdl_node]: New goal: [0.620000, 0.000000, 0.400000], rotation of 90.0 deg
+[ros2_kdl_node-9] [INFO] [1796903900.026517079] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [INFO] [1796903900.043961411] [wall_detector_node]: Wall at [-0.1000, 0.6492, -0.0012], yaw -1.555 rad, top 0.375 x 0.101 m at 0.355 m (2 objects, 1598 top points)
+[wall_detector_node-11] [WARN] [1796903900.636927830] [wall_detector_node]: Object of the size of the wall at [0.01, 0.27], but only 0% of it is red: not a removable wall
+[ros2_kdl_node-9] [INFO] [1796903902.154955207] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.577, max 1.071, final 0.624. Orientation error [mrad]: mean 0.746, max 1.959, final 0.909
+[mission_coordinator.py-26] [INFO] [1796903902.157970286] [mission_coordinator]: Arm to observation: Motion completed (1.0 s)
+[ros2_kdl_node-9] [INFO] [1796903902.158926873] [ros2_kdl_node]: New goal: [0.400000, 0.000000, 0.450000], rotation of 69.9 deg
+[ros2_kdl_node-9] [INFO] [1796903902.160356304] [ros2_kdl_node]: Motion started (1.0 s)
+[wall_detector_node-11] [WARN] [1796903902.511358960] [wall_detector_node]: Nothing above the floor
+[ros2_kdl_node-9] [INFO] [1796903904.527322510] [ros2_kdl_node]: Motion completed. Position error [mm]: mean 0.201, max 0.513, final 0.177. Orientation error [mrad]: mean 0.423, max 1.019, final 0.412
+[mission_coordinator.py-26] [INFO] [1796903904.534829958] [mission_coordinator]: Arm to travel: Motion completed (1.0 s)
+[mission_coordinator.py-26] [INFO] [1796903904.536474212] [mission_coordinator]: Wall set down at (10.65, 3.82) in the map frame
+[mission_coordinator.py-26] [INFO] [1796903904.538512718] [mission_coordinator]: Wall 3 removed (95.5 s)
+[controller_server-15] [INFO] [1796903904.539460327] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-17] [INFO] [1796903904.545558821] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[mission_coordinator.py-26] [INFO] [1796903904.550836544] [mission_coordinator]: Navigating to goal: 10.3 0.0...
+[bt_navigator-19] [INFO] [1796903904.555256281] [bt_navigator]: Begin navigating from current location (9.99, 3.73) to (10.30, 0.00)
+[wall_detector_node-11] [WARN] [1796903904.603405029] [wall_detector_node]: Object with a top of 0.455 x 0.128 m at 0.506 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903904.746336579] [controller_server]: Received a goal, begin computing control effort.
+[wall_detector_node-11] [WARN] [1796903905.643893050] [wall_detector_node]: Object of the size of the wall at [4.65, -2.79], but only 2% of it is red: not a removable wall
+[controller_server-15] [INFO] [1796903905.846693373] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903906.846687035] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903907.846710949] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903908.946696182] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903909.439715263] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 279 X 236 at 0.050000 m/pix
+[planner_server-17] [INFO] [1796903909.517454550] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 279 X 236 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903909.946813126] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903910.160819785] [wall_detector_node]: Object with a top of 0.361 x 0.253 m at 0.559 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903910.947160571] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903911.439597201] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 279 X 236 at 0.050000 m/pix
+[wall_detector_node-11] [WARN] [1796903911.467672784] [wall_detector_node]: Object of the size of the wall at [3.30, -1.22], but only 0% of it is red: not a removable wall
+[planner_server-17] [INFO] [1796903911.519547860] [global_costmap.global_costmap]: StaticLayer: Resizing static layer to 279 X 236 at 0.050000 m/pix
+[controller_server-15] [INFO] [1796903912.046686482] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903913.046728116] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903914.046684900] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903915.046683964] [controller_server]: Passing new path to controller.
+[wall_detector_node-11] [WARN] [1796903916.027888069] [wall_detector_node]: Object of the size of the wall at [2.01, -0.79], but only 2% of it is red: not a removable wall
+[wall_detector_node-11] [WARN] [1796903916.029822173] [wall_detector_node]: Object with a top of 0.379 x 0.000 m at 0.228 m: not the wall, or seen only in part
+[controller_server-15] [INFO] [1796903916.146689575] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903917.147066879] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903918.146697289] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903919.246684951] [controller_server]: Passing new path to controller.
+[controller_server-15] [INFO] [1796903919.547079785] [controller_server]: Reached the goal!
+[bt_navigator-19] [INFO] [1796903919.585706634] [bt_navigator]: Goal succeeded
+[mission_coordinator.py-26] [INFO] [1796903919.617340100] [mission_coordinator]: Mission completed in 101.7 s, walls removed: 3
+[INFO] [mission_coordinator.py-26]: process has finished cleanly [pid 11016]
+[wall_detector_node-11] [WARN] [1796903921.896701813] [wall_detector_node]: Object with a top of 0.736 x 0.334 m at 0.844 m: not the wall, or seen only in part
+[wall_detector_node-11] [WARN] [1796903926.105399782] [wall_detector_node]: Object with a top of 0.826 x 0.381 m at 0.340 m: not the wall, or seen only in part

@@ -1,0 +1,58 @@
+arm_control_node:
+  ros__parameters:
+    traj_duration: 1.0     # s, ogni moto
+    # s; una rampa più corta abbassa la velocità massima del moto, 1 / (traj_duration - acc_duration) del percorso al
+    # secondo: con 0.25 s il moto dal deposito alla posa di osservazione chiede 3,2 rad/s, oltre il limite dell'UR5e (pi)
+    acc_duration: 0.20
+    # numero nominale di passi di controllo di un moto (stato dei giunti a 333 Hz x traj_duration): dà il periodo del
+    # primo passo e il periodo massimo accettato. Il periodo vero viene dagli stamp dello stato dei giunti
+    trajectory_len: 333
+
+    # guadagno dell'errore di posizione nel CLIK (1/s)
+    Kp: 10.0
+    # guadagno dell'errore di orientamento nel CLIK (1/s)
+    Ko: 10.0
+    # guadagni della dinamica inversa nello spazio dei giunti (pulsazione naturale 10 rad/s, smorzamento critico)
+    Kp_joint: 100.0
+    Kd_joint: 20.0
+
+
+    # catena KDL e giunti del braccio, nell'ordine della catena (lo stesso di arm_effort_controller)
+    base_link: arm_base_link
+    tip_link: arm_grasp_point
+    joint_names:
+      - arm_shoulder_pan_joint
+      - arm_shoulder_lift_joint
+      - arm_elbow_joint
+      - arm_wrist_1_joint
+      - arm_wrist_2_joint
+      - arm_wrist_3_joint
+
+    # attesa prima di iniziare la traiettoria, mentre il robot si assesta a terra (s)
+    start_delay: 2.0
+    # i goal più lontani di così da arm_base_link vengono rifiutati (m)
+    max_reach: 0.80
+
+
+wall_grasp_node:
+  ros__parameters:
+    # pose lungo la verticale, rispetto all'altezza della piastra del muro (m).
+    # Avvicinamento: abbastanza in alto perché la telecamera veda il muro e lo ricontrolli prima della discesa
+    approach_height: 0.30
+    grasp_depth: 0.001
+    lift_height: 0.35       # la base del muro passa sopra la piastra superiore dell'Husky
+    drop_height: 0.008
+    retreat_height: 0.25
+    # deposito a sinistra: punto (x, y) in arm_base_link e yaw del muro posato lì (rad). Il deposito a destra è la
+    # sua immagine speculare (x, -y, -yaw); il lato lo sceglie il coordinatore (passo place, campo side). Gli stessi
+    # valori sono in config/mission.yaml di husky_ur_navigation (deposit_position, deposit_yaw)
+    deposit_position: [-0.10, 0.65]
+    deposit_yaw: 1.5708
+    # controlli: arrivo a un goal, pinza sulla piastra, muro spostato (m, rad), età del rilevamento (s).
+    # yaw_tol è l'angolo della rotazione tra due orientamenti: per una piastra orizzontale è l'errore di yaw
+    arrive_tol: 0.005
+    xy_tol: 0.01
+    z_tol: 0.005
+    yaw_tol: 0.05
+    move_tol: 0.01
+    max_pose_age: 0.5

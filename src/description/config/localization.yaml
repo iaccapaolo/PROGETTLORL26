@@ -1,0 +1,33 @@
+# EKF di robot_localization: odometria delle ruote e giroscopio dell'IMU (da localization.yaml di clearpath_control per l'A200).
+# Pubblica odom -> base_link al posto del controller delle ruote, e /platform/odom/filtered.
+ekf_node:
+  ros__parameters:
+    use_sim_time: true
+    frequency: 50.0
+    two_d_mode: true           # pavimento piano: z, rollio e beccheggio sono zero
+    publish_tf: true
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom          # EKF locale: odometria continua, nessuna posa assoluta
+
+    # ruote: velocità in avanti e laterale (zero, la base non si muove di lato) e velocità di yaw.
+    # Solo velocità: lo yaw delle ruote, integrato, deriva con lo slittamento e tirerebbe contro il giroscopio
+    odom0: /platform/odom
+    odom0_config: [false, false, false,
+                   false, false, false,
+                   true,  true,  false,
+                   false, false, true,
+                   false, false, false]
+    odom0_differential: false
+    odom0_queue_size: 10
+
+    # IMU: solo la velocità di yaw del giroscopio, come fa Clearpath per le IMU dei suoi robot
+    imu0: /platform/imu
+    imu0_config: [false, false, false,
+                  false, false, false,
+                  false, false, false,
+                  false, false, true,
+                  false, false, false]
+    imu0_differential: false
+    imu0_queue_size: 10
+    imu0_remove_gravitational_acceleration: true

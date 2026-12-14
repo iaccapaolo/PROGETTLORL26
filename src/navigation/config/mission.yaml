@@ -1,0 +1,42 @@
+# parametri del coordinatore della missione (mission_coordinator.py). Il goal finale viene dagli argomenti del launch.
+mission_coordinator:
+  ros__parameters:
+    target_distance: 0.75      # m, faccia del muro dal centro della base dopo l'allineamento
+    align_timeout: 60.0        # s
+    step_timeout: 30.0         # s, un moto del braccio o un passo di presa
+    retries: 3                 # tentativi della navigazione, dei passi approach e grasp e della presa intera
+    # ricerca dell'ostacolo rispetto alla mappa statica
+    map_tolerance: 0.15        # m, le celle di ostacolo così vicine a una parete della mappa sono parete
+    min_cells: 3               # celle di ostacolo necessarie per accettare un ostacolo
+    # ricerca dell'ostacolo con scansione e telecamera (ambiente sconosciuto, obstacle_check: sensors, impostato dal
+    # launch file): un segmento della scansione lungo quanto la faccia del muro (laser_align_node, parametri
+    # wall_length e length_tolerance), nel punto in cui la telecamera ha visto il muro
+    wall_timeout: 10.0         # s, a un recupero di Nav2 conta solo un muro visto dalla telecamera così di recente
+    wall_range: 8.0            # m, distanza massima tra la base e il muro visto
+    match_distance: 0.5        # m, più vicino di così è lo stesso muro (scansione e telecamera, visto di nuovo, posato dal braccio)
+    align_range: 2.0           # m, allineamento laser da qui (Basiri et al.); più lontano, prima Nav2 fino a un waypoint
+    initial_spin: 6.2832       # rad di rotazione sul posto all'avvio, per vedere tutto intorno (0: nessuna)
+    approach_distance: 1.5     # m, centro della base dal muro in quel waypoint
+    approach_min_distance: 1.0 # m, waypoint più vicino al muro, se più lontano non c'è spazio per girare
+    turn_radius: 0.70          # m, spazio per girare sul posto (gli angoli della base descrivono 0,65 m)
+    # lato del deposito, scelto dalla mappa prima della presa. Deposito a sinistra in arm_base_link: uguale a
+    # deposit_position e deposit_yaw di wall_grasp_node (control/config/arm_params.yaml); quello a destra è la sua
+    # immagine speculare
+    deposit_position: [-0.10, 0.65]  # m
+    deposit_yaw: 1.5708        # rad
+    wall_size: [0.10, 0.40]    # m, muro visto dall'alto: lungo il suo asse x e lungo l'asse y
+    deposit_side: left         # lato preferito quando c'è posto da tutte e due le parti
+    deposit_margin: 0.15       # m, nessun ostacolo così vicino al muro posato
+    deposit_room: 1.0          # m, più spazio di così conta allo stesso modo (poi decide il lato preferito)
+    # pose del braccio per nome: grasp point in arm_base_link, posizione (m) e orientamento come rollio, beccheggio, yaw (rad)
+    poses:
+      observation:             # telecamera 40 cm sopra il muro
+        position: [0.62, 0.0, 0.40]
+        rpy: [0.0, 3.14159265, 0.0]
+      # mentre la base si muove: telecamera rivolta in avanti, 20 gradi verso il basso, per vedere il muro da lontano;
+      # sull'asse della base, quindi uguale per un deposito a sinistra o a destra. Con x = 0.25 il centro del polso è
+      # quasi sull'asse del giunto di spalla (singolarità di spalla). Il grasp point sta 15 cm davanti all'ingombro di
+      # Nav2, ma lì il braccio è a più di 0,7 m dal pavimento: i muri sono alti 0,5 m
+      travel:
+        position: [0.40, 0.0, 0.45]
+        rpy: [0.0, 1.92079633, 0.0]

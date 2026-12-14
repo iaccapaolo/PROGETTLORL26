@@ -1,0 +1,15 @@
+# goal: distanza della faccia del muro dal centro della base, con la base rivolta verso il muro
+float64 target_distance  # m
+# facoltativo: dove è stato visto il muro (per esempio dalla telecamera), per trovarlo nella scansione ovunque sia
+# intorno alla base. Con frame_id vuoto il muro si cerca nel cono davanti alla base
+geometry_msgs/PointStamped wall_hint
+---
+# risultato
+bool success
+string message           # per esempio muro non trovato nella scansione
+float64 wall_distance    # m, distanza raggiunta dalla faccia del muro
+float64 yaw_error        # rad, yaw della base rispetto alla normale della faccia
+---
+# feedback
+float64 position_error   # m, distanza del centro della base dal punto del goal (e_p)
+float64 yaw_error        # rad, e_psi

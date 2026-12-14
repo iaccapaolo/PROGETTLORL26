@@ -1,0 +1,56 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 500  # Hz, alzato nella fase 2 per il controllo in coppia del braccio
+    use_sim_time: true
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    platform_velocity_controller:
+      type: diff_drive_controller/DiffDriveController
+
+    arm_effort_controller:
+      type: effort_controllers/JointGroupEffortController
+
+
+
+platform_velocity_controller:
+  ros__parameters:
+    left_wheel_names: ["front_left_wheel_joint", "rear_left_wheel_joint"]
+    right_wheel_names: ["front_right_wheel_joint", "rear_right_wheel_joint"]
+
+    wheel_separation: 0.555
+    wheel_separation_multiplier: 1.90
+    wheel_radius: 0.1651
+
+    publish_rate: 50.0
+    odom_frame_id: odom
+    base_frame_id: base_link
+    # covarianze dell'odometria delle ruote (valori di clearpath_control): la velocità di yaw è la misura meno
+    # affidabile, per lo slittamento dello skid-steer
+    pose_covariance_diagonal : [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+    twist_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+    # odom -> base_link lo pubblica l'EKF di robot_localization
+    enable_odom_tf: false
+
+    use_stamped_vel: false
+    cmd_vel_timeout: 0.5
+
+    linear.x.has_velocity_limits: true
+    linear.x.max_velocity: 1.0
+    linear.x.min_velocity: -1.0
+    angular.z.has_velocity_limits: true
+    angular.z.max_velocity: 1.0
+    angular.z.min_velocity: -1.0
+
+
+
+arm_effort_controller:
+  ros__parameters:
+    joints:
+      - arm_shoulder_pan_joint
+      - arm_shoulder_lift_joint
+      - arm_elbow_joint
+      - arm_wrist_1_joint
+      - arm_wrist_2_joint
+      - arm_wrist_3_joint
