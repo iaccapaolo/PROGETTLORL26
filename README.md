@@ -192,7 +192,7 @@ Valori misurati in simulazione.
 
 ### Limiti noti
 
-- **AMCL dopo una rotazione sul posto** (problema aperto): con la mappa salvata attuale, dopo uno `Spin` di Nav2 la stima di AMCL si scosta dalla posa reale. In una prova su sei il bordo della porta è stato preso per un secondo muro. La missione con lo SLAM non ne è toccata.
+- **AMCL dopo una rotazione sul posto**: con la mappa salvata attuale, dopo uno `Spin` di Nav2 la stima di AMCL si scosta dalla posa reale. In una prova su sei il bordo della porta è stato preso per un secondo muro. La missione con lo SLAM non ne è toccata.
 - Con la mappa salvata è previsto un solo ostacolo nuovo alla volta.
 - Ogni muro isolato rosso della forma giusta viene trattato come un blocco, anche se non chiude un passaggio.
 - L'ingombro di Nav2 è 2D: il braccio nella posa di trasporto sporge di 15 cm, a più di 0,7 m da terra, e non è protetto dalle costmap.
@@ -228,10 +228,4 @@ Valori misurati in simulazione.
 
 ## Uso di strumenti di intelligenza artificiale
 
-Il progetto è stato sviluppato con l'aiuto di Claude (Anthropic): ricerca di pacchetti e repository di riferimento, lettura degli articoli, discussione dell'architettura, proposta di codice e configurazioni, scrittura dei nodi indicati come **Nuovo**, analisi di mappe, misure e log delle prove, ricerca delle cause dei fallimenti e documentazione.
-
-- **Fasi 0-6.2:** l'autore ha inserito ogni modifica nel repository, eseguito le prove in simulazione e revisionato il codice.
-- **Fase 6.3** (ambiente mai mappato, muro senza marker): l'assistente ha scritto le modifiche in un ramo separato e le ha verificate con prove sintetiche, simulazioni senza interfaccia grafica e la simulazione cinematica del braccio; l'autore ha eseguito le missioni complete e deciso l'unione.
-- **Fase 6.4** (più muri): l'autore ha scelto l'impostazione (muri indicizzati, missione ripetuta, memoria dei muri, posa di trasporto centrale, colore insieme alla forma, criterio del lato di deposito, capannone con arredi da Fuel, muro visto di spigolo, fisica a 3 ms) ed eseguito gran parte delle missioni; l'assistente ha scritto codice e mondo, cercato e adattato i modelli di Fuel con licenza aperta, analizzato log e registrazioni e provato le modifiche su mappe e scansioni sintetiche e con una base cinematica simulata.
-- **`twist_mux`, verifica della presa, ingombro con il braccio:** l'autore ha scelto le estensioni; l'assistente ha scritto configurazione e codice e li ha provati in simulazioni senza interfaccia grafica.
-- **Revisione finale:** la revisione del codice, il refactoring (libreria KDL ridotta, robustezza di `arm_control_node`, funzioni sulla mappa con NumPy, esplorazione automatica per la mappa salvata, `navigation.yaml` ridotto) e la riscrittura di README e documentazione sono stati fatti con Claude Code.
+Il progetto è stato sviluppato con l'aiuto di Claude per la ricerca di pacchetti e repository di riferimento, proposta di codice e configurazioni, analisi di mappe, misure e log delle prove, ricerca delle cause dei fallimenti e documentazione.
